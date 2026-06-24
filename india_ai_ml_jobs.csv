@@ -1,0 +1,601 @@
+company,role,city,sector,experience_years,experience_band,salary_lpa,skills,work_mode,month,year,posted_date
+Flipkart,LLM Engineer,Bangalore,Fintech,0.4,Entry Level (0-2 yrs),14.8,"Prompt Engineering, RAG, Python, Hugging Face, FastAPI",On-site,4,2024,2024-04-18
+Darwinbox,LLM Engineer,Bangalore,Logistics,2.7,Mid Level (2-5 yrs),26.8,"FastAPI, LangChain, Hugging Face",On-site,4,2025,2025-04-04
+Razorpay,MLOps Engineer,Bangalore,SaaS,6.8,Senior (5-8 yrs),54.2,"MLflow, Airflow, Python, GCP, AWS",Hybrid,10,2025,2025-10-19
+Zomato,Machine Learning Engineer,Bangalore,SaaS,4.3,Mid Level (2-5 yrs),34.7,"Docker, Python, PyTorch",Hybrid,6,2024,2024-06-12
+LeadSquared,Computer Vision Engineer,Bangalore,Gaming,7.1,Senior (5-8 yrs),32.1,"OpenCV, TensorFlow, C++, CUDA, YOLO",On-site,11,2024,2024-11-22
+Netmeds,Machine Learning Engineer,Bangalore,E-commerce,0.1,Entry Level (0-2 yrs),9.8,"Python, Scikit-learn, MLflow, TensorFlow",Hybrid,7,2025,2025-07-05
+PhonePe,LLM Engineer,Bangalore,Cybersecurity,2.8,Mid Level (2-5 yrs),26.7,"Hugging Face, OpenAI API, LangChain, RAG, Prompt Engineering",On-site,1,2024,2024-01-05
+Bounce,ML Platform Engineer,Bangalore,Edtech,2.2,Mid Level (2-5 yrs),22.6,"Kubernetes, Kafka, Scala, Python",Hybrid,9,2025,2025-09-25
+Razorpay,Computer Vision Engineer,Bangalore,SaaS,3.4,Mid Level (2-5 yrs),34.1,"PyTorch, TensorFlow, OpenCV, Python, C++",Hybrid,9,2024,2024-09-05
+CRED,Research Scientist,Bangalore,SaaS,11.7,Lead (8+ yrs),114.3,"Research, Mathematics, Python, Statistics, PyTorch",On-site,4,2024,2024-04-03
+Rapido,Data Scientist,Bangalore,Gaming,10.1,Lead (8+ yrs),58.8,"Pandas, Statistics, R, SQL, Power BI",Remote,9,2024,2024-09-23
+LeadSquared,ML Platform Engineer,Bangalore,Fintech,4.7,Mid Level (2-5 yrs),24.0,"Spark, Python, Kafka",Hybrid,4,2024,2024-04-01
+Darwinbox,Machine Learning Engineer,Bangalore,Cybersecurity,1.8,Entry Level (0-2 yrs),16.3,"MLflow, Scikit-learn, TensorFlow",On-site,3,2025,2025-03-08
+IBM Kolkata,Data Analyst,Kolkata,Fintech,0.2,Entry Level (0-2 yrs),11.2,"Tableau, Statistics, SQL, Power BI",Hybrid,6,2024,2024-06-08
+Analyttica,Deep Learning Engineer,Bangalore,Fintech,0.4,Entry Level (0-2 yrs),11.6,"CUDA, Keras, Python",Hybrid,9,2024,2024-09-03
+Mphasis,NLP Engineer,Kolkata,Gaming,1.0,Entry Level (0-2 yrs),8.6,"Python, Hugging Face, BERT, PyTorch",On-site,8,2025,2025-08-14
+MoEngage,Research Scientist,Bangalore,Fintech,3.5,Mid Level (2-5 yrs),18.8,"Python, Statistics, LaTeX",Hybrid,1,2024,2024-01-19
+slice,Research Scientist,Bangalore,E-commerce,1.9,Entry Level (0-2 yrs),7.0,"Python, Statistics, Arxiv",Hybrid,10,2024,2024-10-19
+Navi Technologies,Data Scientist,Bangalore,SaaS,3.8,Mid Level (2-5 yrs),25.5,"R, Tableau, SQL, Power BI",On-site,11,2025,2025-11-15
+Netmeds,Data Scientist,Bangalore,SaaS,1.2,Entry Level (0-2 yrs),12.8,"Python, Statistics, R",On-site,6,2024,2024-06-08
+CRED,Deep Learning Engineer,Bangalore,Edtech,7.1,Senior (5-8 yrs),48.4,"Keras, Python, Transformers, TensorFlow, CUDA",Remote,3,2025,2025-03-04
+Accenture Kolkata,Research Scientist,Kolkata,SaaS,0.6,Entry Level (0-2 yrs),8.5,"PyTorch, LaTeX, Research, Mathematics",Remote,1,2024,2024-01-21
+Freshworks,Machine Learning Engineer,Bangalore,Fintech,1.5,Entry Level (0-2 yrs),13.6,"Scikit-learn, SQL, PyTorch, MLflow",On-site,12,2024,2024-12-18
+InMobi,AI Product Manager,Bangalore,E-commerce,3.3,Mid Level (2-5 yrs),15.8,"Product Strategy, Python, SQL, Roadmapping",Hybrid,6,2025,2025-06-20
+slice,NLP Engineer,Bangalore,E-commerce,7.9,Senior (5-8 yrs),54.3,"Python, Hugging Face, spaCy, BERT",On-site,12,2024,2024-12-13
+Mphasis,Deep Learning Engineer,Kolkata,E-commerce,1.6,Entry Level (0-2 yrs),11.5,"Transformers, PyTorch, CNNs, Python",On-site,5,2024,2024-05-25
+Darwinbox,Research Scientist,Bangalore,SaaS,4.9,Mid Level (2-5 yrs),25.7,"Python, Research, PyTorch",On-site,10,2025,2025-10-12
+Byju's,Data Analyst,Bangalore,E-commerce,3.5,Mid Level (2-5 yrs),22.7,"Python, Excel, SQL, Tableau, Power BI",On-site,2,2025,2025-02-20
+Urban Company,Data Scientist,Bangalore,E-commerce,5.9,Senior (5-8 yrs),39.3,"SQL, Pandas, Power BI, R",Hybrid,7,2024,2024-07-20
+Mu Sigma,Research Scientist,Bangalore,Cybersecurity,5.9,Senior (5-8 yrs),36.3,"Statistics, LaTeX, Research, Mathematics, PyTorch",Hybrid,9,2025,2025-09-26
+IBM Kolkata,LLM Engineer,Kolkata,SaaS,0.2,Entry Level (0-2 yrs),12.2,"RAG, OpenAI API, Python, LangChain, Prompt Engineering",On-site,4,2024,2024-04-01
+Tiger Analytics,AI Product Manager,Bangalore,E-commerce,5.2,Senior (5-8 yrs),42.4,"Roadmapping, SQL, ML Concepts, Analytics, Python",On-site,12,2024,2024-12-25
+NIIT Technologies,Data Scientist,Kolkata,Cybersecurity,5.7,Senior (5-8 yrs),54.1,"Statistics, Pandas, Python, R, Power BI",On-site,8,2025,2025-08-25
+Bengal Shrachi,LLM Engineer,Kolkata,SaaS,6.3,Senior (5-8 yrs),57.2,"LangChain, Prompt Engineering, Hugging Face, RAG",Hybrid,11,2025,2025-11-25
+Technocraft,ML Platform Engineer,Kolkata,Edtech,0.9,Entry Level (0-2 yrs),14.6,"Kafka, Scala, Databricks",On-site,4,2025,2025-04-23
+Unacademy,Data Scientist,Bangalore,Fintech,3.0,Mid Level (2-5 yrs),24.3,"R, Pandas, Tableau",Remote,10,2025,2025-10-16
+InMobi,Computer Vision Engineer,Bangalore,Cybersecurity,7.6,Senior (5-8 yrs),58.6,"TensorFlow, CUDA, C++, OpenCV",On-site,7,2025,2025-07-01
+LeadSquared,ML Platform Engineer,Bangalore,Gaming,7.2,Senior (5-8 yrs),55.2,"Kubernetes, Scala, Python",Hybrid,11,2024,2024-11-03
+Meesho,Deep Learning Engineer,Bangalore,Gaming,0.5,Entry Level (0-2 yrs),9.9,"TensorFlow, Transformers, CUDA, CNNs",On-site,2,2025,2025-02-01
+Swiggy,MLOps Engineer,Bangalore,E-commerce,0.1,Entry Level (0-2 yrs),17.5,"GCP, Python, Docker",Hybrid,10,2024,2024-10-08
+LeadSquared,Data Scientist,Bangalore,Healthtech,2.7,Mid Level (2-5 yrs),29.0,"R, Statistics, Tableau, Python",Remote,2,2024,2024-02-10
+slice,Data Analyst,Bangalore,SaaS,4.1,Mid Level (2-5 yrs),16.5,"Statistics, Pandas, Python, SQL, Excel",Remote,10,2024,2024-10-26
+IBM Kolkata,Machine Learning Engineer,Kolkata,Edtech,0.9,Entry Level (0-2 yrs),10.4,"SQL, TensorFlow, Python, PyTorch, Scikit-learn",Hybrid,6,2025,2025-06-23
+CRED,LLM Engineer,Bangalore,SaaS,4.0,Mid Level (2-5 yrs),27.3,"FastAPI, Hugging Face, Prompt Engineering, RAG, OpenAI API",On-site,4,2024,2024-04-09
+Infosys Kolkata,Deep Learning Engineer,Kolkata,E-commerce,4.0,Mid Level (2-5 yrs),21.7,"Transformers, TensorFlow, PyTorch, CUDA",On-site,5,2025,2025-05-09
+Accenture Kolkata,Computer Vision Engineer,Kolkata,E-commerce,3.5,Mid Level (2-5 yrs),18.8,"CUDA, YOLO, C++",Hybrid,11,2025,2025-11-15
+Wipro Kolkata,Computer Vision Engineer,Kolkata,Logistics,1.4,Entry Level (0-2 yrs),9.7,"PyTorch, YOLO, TensorFlow, C++, OpenCV",On-site,8,2025,2025-08-10
+Razorpay,LLM Engineer,Bangalore,SaaS,0.2,Entry Level (0-2 yrs),12.4,"LangChain, FastAPI, Prompt Engineering, Hugging Face, RAG",Remote,4,2025,2025-04-08
+Ola,Machine Learning Engineer,Bangalore,Cybersecurity,5.4,Senior (5-8 yrs),31.4,"MLflow, TensorFlow, Scikit-learn",On-site,1,2025,2025-01-16
+Byju's,AI Engineer,Bangalore,Cybersecurity,9.0,Lead (8+ yrs),110.3,"AWS, Python, FastAPI",On-site,11,2024,2024-11-05
+Cloudleaf,Computer Vision Engineer,Bangalore,Gaming,0.5,Entry Level (0-2 yrs),12.7,"TensorFlow, C++, CUDA, OpenCV",Hybrid,8,2025,2025-08-28
+Sigmoid,Computer Vision Engineer,Bangalore,SaaS,2.2,Mid Level (2-5 yrs),34.2,"C++, OpenCV, CUDA",Hybrid,3,2024,2024-03-06
+CRED,Machine Learning Engineer,Bangalore,Cybersecurity,4.1,Mid Level (2-5 yrs),24.4,"Scikit-learn, TensorFlow, SQL",On-site,4,2025,2025-04-26
+Bengal Shrachi,ML Platform Engineer,Kolkata,Healthtech,5.6,Senior (5-8 yrs),33.4,"Databricks, Spark, Kafka",On-site,3,2025,2025-03-20
+Cloudleaf,Computer Vision Engineer,Bangalore,Cybersecurity,3.4,Mid Level (2-5 yrs),21.1,"PyTorch, TensorFlow, CUDA, YOLO",On-site,1,2025,2025-01-24
+Freshworks,Machine Learning Engineer,Bangalore,Cybersecurity,1.9,Entry Level (0-2 yrs),16.0,"MLflow, Python, TensorFlow, SQL, PyTorch",Hybrid,8,2025,2025-08-06
+HCL Kolkata,ML Platform Engineer,Kolkata,Logistics,7.9,Senior (5-8 yrs),44.1,"Kafka, Scala, Python, Spark",Hybrid,8,2025,2025-08-22
+Mphasis,Research Scientist,Kolkata,Fintech,0.2,Entry Level (0-2 yrs),9.0,"Arxiv, Mathematics, Statistics",Hybrid,9,2025,2025-09-14
+Quantiphi,MLOps Engineer,Bangalore,Healthtech,3.5,Mid Level (2-5 yrs),23.8,"Docker, Kubernetes, Airflow",Remote,8,2025,2025-08-04
+Darwinbox,AI Product Manager,Bangalore,E-commerce,7.1,Senior (5-8 yrs),39.3,"Roadmapping, ML Concepts, Product Strategy",Remote,2,2025,2025-02-04
+Meesho,Deep Learning Engineer,Bangalore,Cybersecurity,9.2,Lead (8+ yrs),99.4,"Transformers, CUDA, CNNs, PyTorch",Hybrid,7,2024,2024-07-20
+Dunzo,AI Engineer,Bangalore,SaaS,5.8,Senior (5-8 yrs),53.7,"TensorFlow, Docker, AWS, Python",Hybrid,10,2025,2025-10-28
+Analyttica,Deep Learning Engineer,Bangalore,E-commerce,1.1,Entry Level (0-2 yrs),12.5,"TensorFlow, PyTorch, CNNs, CUDA",Remote,7,2024,2024-07-11
+Clevertap,Data Analyst,Bangalore,Logistics,4.0,Mid Level (2-5 yrs),31.4,"Tableau, SQL, Python",Remote,8,2024,2024-08-17
+ITC Infotech,LLM Engineer,Kolkata,Gaming,1.7,Entry Level (0-2 yrs),17.6,"Hugging Face, OpenAI API, Prompt Engineering",Hybrid,6,2025,2025-06-11
+Dunzo,Deep Learning Engineer,Bangalore,Edtech,5.1,Senior (5-8 yrs),32.1,"CNNs, TensorFlow, PyTorch, Python, Keras",Hybrid,12,2024,2024-12-15
+Ola,Machine Learning Engineer,Bangalore,Healthtech,1.6,Entry Level (0-2 yrs),9.5,"PyTorch, Scikit-learn, SQL, Docker",On-site,2,2025,2025-02-20
+Tiger Analytics,AI Product Manager,Bangalore,Healthtech,0.9,Entry Level (0-2 yrs),9.0,"Analytics, Product Strategy, ML Concepts, SQL",On-site,6,2025,2025-06-21
+Accenture Kolkata,Computer Vision Engineer,Kolkata,SaaS,2.9,Mid Level (2-5 yrs),35.0,"Python, OpenCV, YOLO, PyTorch",Remote,5,2024,2024-05-27
+Freshworks,Machine Learning Engineer,Bangalore,SaaS,4.1,Mid Level (2-5 yrs),29.9,"MLflow, SQL, PyTorch",Hybrid,4,2025,2025-04-08
+Navi Technologies,Computer Vision Engineer,Bangalore,SaaS,4.2,Mid Level (2-5 yrs),28.2,"CUDA, Python, C++",Hybrid,1,2025,2025-01-24
+slice,Computer Vision Engineer,Bangalore,SaaS,0.8,Entry Level (0-2 yrs),8.4,"PyTorch, TensorFlow, CUDA, C++, Python",Remote,8,2025,2025-08-24
+IBM Kolkata,Data Scientist,Kolkata,Logistics,2.2,Mid Level (2-5 yrs),30.1,"Power BI, Tableau, Pandas",On-site,7,2024,2024-07-09
+Fractal Analytics,MLOps Engineer,Bangalore,Logistics,4.0,Mid Level (2-5 yrs),26.7,"Kubernetes, Python, Docker, MLflow, AWS",Remote,4,2024,2024-04-21
+NIIT Technologies,LLM Engineer,Kolkata,Edtech,0.8,Entry Level (0-2 yrs),7.7,"OpenAI API, Hugging Face, Python",On-site,9,2024,2024-09-13
+LeadSquared,LLM Engineer,Bangalore,Gaming,3.6,Mid Level (2-5 yrs),26.7,"LangChain, Hugging Face, Python, Prompt Engineering, OpenAI API",Remote,5,2024,2024-05-23
+Fractal Analytics,Deep Learning Engineer,Bangalore,SaaS,11.4,Lead (8+ yrs),57.0,"TensorFlow, Keras, Transformers, Python, PyTorch",On-site,2,2025,2025-02-03
+Darwinbox,ML Platform Engineer,Bangalore,Edtech,2.1,Mid Level (2-5 yrs),30.7,"Spark, Kubernetes, Scala",Hybrid,9,2024,2024-09-19
+Urban Company,NLP Engineer,Bangalore,SaaS,0.3,Entry Level (0-2 yrs),16.8,"spaCy, Hugging Face, FastAPI",Hybrid,2,2024,2024-02-05
+Bounce,NLP Engineer,Bangalore,Edtech,2.0,Mid Level (2-5 yrs),20.3,"FastAPI, BERT, LLMs",Hybrid,8,2025,2025-08-25
+Cloudleaf,Data Scientist,Bangalore,Fintech,2.7,Mid Level (2-5 yrs),27.3,"Power BI, Tableau, Statistics, SQL, R",On-site,8,2025,2025-08-14
+Tiger Analytics,LLM Engineer,Bangalore,Logistics,8.3,Lead (8+ yrs),55.7,"LangChain, Python, FastAPI, OpenAI API, Hugging Face",On-site,10,2025,2025-10-15
+Sigmoid,Data Scientist,Bangalore,Gaming,5.3,Senior (5-8 yrs),49.6,"Tableau, R, Pandas, Statistics, Python",On-site,8,2025,2025-08-14
+Byju's,Data Analyst,Bangalore,Gaming,0.5,Entry Level (0-2 yrs),17.4,"Tableau, SQL, Pandas, Power BI, Statistics",On-site,12,2025,2025-12-26
+Swiggy,AI Product Manager,Bangalore,SaaS,10.2,Lead (8+ yrs),96.9,"Python, ML Concepts, Product Strategy, SQL",On-site,10,2024,2024-10-05
+PhonePe,Data Scientist,Bangalore,SaaS,3.7,Mid Level (2-5 yrs),17.3,"Statistics, R, Pandas, Python",On-site,5,2025,2025-05-11
+CRED,AI Engineer,Bangalore,Gaming,3.2,Mid Level (2-5 yrs),17.8,"Python, AWS, Docker, PyTorch, FastAPI",Hybrid,3,2025,2025-03-10
+Netmeds,AI Product Manager,Bangalore,Cybersecurity,4.7,Mid Level (2-5 yrs),18.1,"Product Strategy, Analytics, Python, SQL, ML Concepts",Hybrid,7,2025,2025-07-07
+Wipro Kolkata,MLOps Engineer,Kolkata,E-commerce,2.8,Mid Level (2-5 yrs),28.6,"Airflow, AWS, Kubernetes, Python",On-site,10,2024,2024-10-01
+Unacademy,AI Engineer,Bangalore,Gaming,5.9,Senior (5-8 yrs),33.6,"Kubernetes, FastAPI, PyTorch, Docker",Hybrid,4,2025,2025-04-03
+MoEngage,Machine Learning Engineer,Bangalore,Gaming,3.4,Mid Level (2-5 yrs),16.6,"MLflow, PyTorch, Docker, SQL",On-site,7,2024,2024-07-11
+Navi Technologies,Deep Learning Engineer,Bangalore,Gaming,7.8,Senior (5-8 yrs),32.6,"PyTorch, CUDA, Keras",Hybrid,7,2025,2025-07-24
+Byju's,AI Engineer,Bangalore,Healthtech,1.3,Entry Level (0-2 yrs),12.4,"AWS, TensorFlow, Kubernetes",On-site,3,2025,2025-03-07
+Meesho,ML Platform Engineer,Bangalore,Logistics,1.9,Entry Level (0-2 yrs),13.5,"Scala, Kubernetes, Databricks, Docker",Remote,11,2025,2025-11-05
+Tiger Analytics,Deep Learning Engineer,Bangalore,Cybersecurity,4.4,Mid Level (2-5 yrs),26.8,"Keras, Python, TensorFlow, CUDA",On-site,6,2025,2025-06-03
+Urban Company,Data Scientist,Bangalore,E-commerce,3.5,Mid Level (2-5 yrs),24.3,"Power BI, Tableau, Python, Pandas, SQL",On-site,8,2024,2024-08-02
+Bounce,MLOps Engineer,Bangalore,Cybersecurity,8.3,Lead (8+ yrs),95.2,"Docker, AWS, MLflow",Hybrid,10,2024,2024-10-12
+Ola,Data Analyst,Bangalore,Gaming,3.0,Mid Level (2-5 yrs),27.0,"Pandas, Excel, SQL, Statistics, Power BI",On-site,12,2024,2024-12-11
+LeadSquared,AI Engineer,Bangalore,Gaming,9.2,Lead (8+ yrs),95.9,"FastAPI, PyTorch, Docker, Python, Kubernetes",Hybrid,6,2024,2024-06-22
+MoEngage,ML Platform Engineer,Bangalore,E-commerce,8.4,Lead (8+ yrs),96.9,"Kafka, Python, Scala, Kubernetes, Databricks",On-site,8,2024,2024-08-08
+TCS Kolkata,Data Scientist,Kolkata,Logistics,1.6,Entry Level (0-2 yrs),12.1,"Power BI, Tableau, Statistics, Python, SQL",Remote,10,2024,2024-10-20
+CRED,AI Engineer,Bangalore,Gaming,7.3,Senior (5-8 yrs),54.3,"Kubernetes, FastAPI, Python",On-site,12,2024,2024-12-15
+Netmeds,LLM Engineer,Bangalore,Cybersecurity,5.7,Senior (5-8 yrs),37.2,"FastAPI, LangChain, OpenAI API, Hugging Face",Hybrid,7,2025,2025-07-06
+IBM Kolkata,AI Product Manager,Kolkata,Edtech,0.5,Entry Level (0-2 yrs),13.7,"Roadmapping, Product Strategy, Analytics, SQL",Hybrid,5,2025,2025-05-17
+Sigmoid,Data Scientist,Bangalore,Logistics,8.9,Lead (8+ yrs),81.6,"Python, Pandas, Power BI, Tableau",On-site,2,2025,2025-02-08
+slice,Data Scientist,Bangalore,Healthtech,6.9,Senior (5-8 yrs),53.7,"Python, SQL, Pandas",Hybrid,8,2025,2025-08-20
+Zomato,Machine Learning Engineer,Bangalore,E-commerce,1.7,Entry Level (0-2 yrs),12.6,"MLflow, Docker, PyTorch, Python, Scikit-learn",On-site,1,2024,2024-01-14
+Navi Technologies,Deep Learning Engineer,Bangalore,Healthtech,1.7,Entry Level (0-2 yrs),12.0,"Python, CNNs, Keras, PyTorch, TensorFlow",On-site,1,2025,2025-01-08
+CRED,ML Platform Engineer,Bangalore,Cybersecurity,3.6,Mid Level (2-5 yrs),22.2,"Kubernetes, Scala, Databricks, Python, Spark",On-site,7,2025,2025-07-09
+InMobi,Data Scientist,Bangalore,Logistics,1.5,Entry Level (0-2 yrs),13.5,"Tableau, SQL, R, Python, Statistics",Hybrid,3,2025,2025-03-23
+CRED,AI Engineer,Bangalore,Logistics,1.6,Entry Level (0-2 yrs),11.5,"PyTorch, Python, AWS, Kubernetes",Remote,9,2025,2025-09-27
+Freshworks,Machine Learning Engineer,Bangalore,SaaS,5.6,Senior (5-8 yrs),40.7,"Docker, SQL, TensorFlow",On-site,6,2025,2025-06-13
+Dunzo,Data Analyst,Bangalore,Gaming,0.4,Entry Level (0-2 yrs),14.3,"Statistics, Power BI, Excel, SQL",On-site,10,2024,2024-10-18
+Razorpay,Data Scientist,Bangalore,Fintech,0.6,Entry Level (0-2 yrs),11.4,"Pandas, R, Power BI, SQL, Tableau",Hybrid,6,2025,2025-06-09
+Bounce,Machine Learning Engineer,Bangalore,Cybersecurity,1.3,Entry Level (0-2 yrs),10.4,"SQL, Scikit-learn, Python, Docker, TensorFlow",On-site,2,2024,2024-02-25
+InMobi,Data Analyst,Bangalore,Healthtech,8.1,Lead (8+ yrs),60.7,"Excel, Statistics, Tableau, SQL",Hybrid,7,2025,2025-07-21
+Razorpay,Machine Learning Engineer,Bangalore,SaaS,6.5,Senior (5-8 yrs),41.6,"Python, TensorFlow, SQL, PyTorch, Docker",Hybrid,8,2024,2024-08-04
+Zomato,Deep Learning Engineer,Bangalore,SaaS,1.4,Entry Level (0-2 yrs),18.0,"Transformers, TensorFlow, CNNs, Python, Keras",Remote,3,2024,2024-03-26
+PhonePe,Data Scientist,Bangalore,Cybersecurity,11.2,Lead (8+ yrs),66.6,"Python, SQL, Statistics, Tableau",Hybrid,9,2024,2024-09-20
+Wipro Kolkata,Computer Vision Engineer,Kolkata,Healthtech,4.2,Mid Level (2-5 yrs),24.6,"C++, YOLO, TensorFlow, Python",Remote,11,2024,2024-11-15
+Quantiphi,MLOps Engineer,Bangalore,Healthtech,1.7,Entry Level (0-2 yrs),12.6,"Docker, GCP, MLflow, Python, Airflow",On-site,3,2025,2025-03-23
+Quantiphi,Computer Vision Engineer,Bangalore,Healthtech,5.8,Senior (5-8 yrs),49.1,"PyTorch, OpenCV, C++, Python, TensorFlow",Hybrid,10,2024,2024-10-06
+MoEngage,AI Product Manager,Bangalore,E-commerce,1.8,Entry Level (0-2 yrs),6.5,"Product Strategy, Analytics, Python",Hybrid,7,2024,2024-07-16
+Webel,Computer Vision Engineer,Kolkata,Fintech,2.9,Mid Level (2-5 yrs),19.9,"YOLO, PyTorch, C++, Python, CUDA",On-site,7,2025,2025-07-15
+Navi Technologies,AI Engineer,Bangalore,Logistics,1.4,Entry Level (0-2 yrs),14.8,"FastAPI, PyTorch, TensorFlow, Python",On-site,2,2025,2025-02-15
+Razorpay,Machine Learning Engineer,Bangalore,Logistics,0.8,Entry Level (0-2 yrs),13.4,"Docker, Scikit-learn, TensorFlow",On-site,3,2025,2025-03-17
+Dunzo,Computer Vision Engineer,Bangalore,Fintech,2.3,Mid Level (2-5 yrs),22.9,"OpenCV, C++, TensorFlow, PyTorch",On-site,8,2025,2025-08-10
+Urban Company,Data Scientist,Bangalore,E-commerce,4.6,Mid Level (2-5 yrs),29.6,"SQL, Python, Pandas, Tableau",On-site,5,2024,2024-05-13
+Netmeds,Research Scientist,Bangalore,Logistics,2.0,Entry Level (0-2 yrs),14.2,"PyTorch, Python, Mathematics",Hybrid,6,2025,2025-06-25
+Navi Technologies,Research Scientist,Bangalore,Healthtech,2.1,Mid Level (2-5 yrs),15.8,"Research, Mathematics, Statistics, LaTeX, Python",On-site,10,2025,2025-10-06
+Navi Technologies,LLM Engineer,Bangalore,Fintech,6.8,Senior (5-8 yrs),45.2,"RAG, Hugging Face, FastAPI, OpenAI API, LangChain",On-site,11,2024,2024-11-14
+Bounce,LLM Engineer,Bangalore,Fintech,6.9,Senior (5-8 yrs),47.9,"Prompt Engineering, RAG, FastAPI, LangChain",Hybrid,3,2025,2025-03-05
+Infosys Kolkata,Machine Learning Engineer,Kolkata,E-commerce,4.1,Mid Level (2-5 yrs),18.8,"TensorFlow, PyTorch, Scikit-learn, SQL",Hybrid,10,2025,2025-10-28
+Accenture Kolkata,Machine Learning Engineer,Kolkata,Cybersecurity,6.6,Senior (5-8 yrs),46.8,"PyTorch, MLflow, Docker, TensorFlow, Python",Remote,6,2025,2025-06-22
+Accenture Kolkata,ML Platform Engineer,Kolkata,SaaS,4.1,Mid Level (2-5 yrs),27.2,"Spark, Kafka, Kubernetes",On-site,5,2025,2025-05-23
+Clevertap,Deep Learning Engineer,Bangalore,Logistics,0.7,Entry Level (0-2 yrs),17.2,"TensorFlow, Transformers, Python, CUDA, PyTorch",Remote,3,2025,2025-03-02
+Clevertap,Data Scientist,Bangalore,SaaS,0.9,Entry Level (0-2 yrs),9.1,"R, Power BI, Statistics, SQL",On-site,10,2024,2024-10-08
+Dunzo,Research Scientist,Bangalore,Fintech,0.5,Entry Level (0-2 yrs),7.2,"LaTeX, Mathematics, Python, PyTorch",Remote,3,2025,2025-03-21
+NIIT Technologies,Deep Learning Engineer,Kolkata,E-commerce,2.6,Mid Level (2-5 yrs),34.3,"TensorFlow, CNNs, Python, Keras",Hybrid,12,2024,2024-12-06
+Rapido,AI Engineer,Bangalore,Fintech,8.1,Lead (8+ yrs),108.5,"PyTorch, Kubernetes, TensorFlow, Python",On-site,10,2024,2024-10-11
+Darwinbox,Research Scientist,Bangalore,Healthtech,4.7,Mid Level (2-5 yrs),17.7,"Mathematics, Research, PyTorch, Python, Statistics",Hybrid,11,2025,2025-11-23
+MoEngage,MLOps Engineer,Bangalore,Gaming,6.7,Senior (5-8 yrs),52.7,"Airflow, AWS, MLflow",Hybrid,2,2025,2025-02-22
+Meesho,Deep Learning Engineer,Bangalore,SaaS,0.5,Entry Level (0-2 yrs),9.1,"CUDA, TensorFlow, CNNs",Hybrid,10,2024,2024-10-09
+Clevertap,NLP Engineer,Bangalore,SaaS,0.2,Entry Level (0-2 yrs),9.7,"FastAPI, LLMs, spaCy, Python",On-site,4,2024,2024-04-05
+Fractal Analytics,LLM Engineer,Bangalore,Edtech,9.5,Lead (8+ yrs),99.1,"FastAPI, RAG, LangChain, Prompt Engineering",Hybrid,9,2025,2025-09-03
+Wipro Kolkata,Machine Learning Engineer,Kolkata,E-commerce,7.7,Senior (5-8 yrs),36.1,"Scikit-learn, Docker, TensorFlow, PyTorch, Python",Hybrid,8,2024,2024-08-17
+Swiggy,Deep Learning Engineer,Bangalore,SaaS,0.8,Entry Level (0-2 yrs),12.8,"CUDA, CNNs, TensorFlow, Python, PyTorch",Hybrid,12,2024,2024-12-19
+Sigmoid,MLOps Engineer,Bangalore,Gaming,6.6,Senior (5-8 yrs),31.8,"MLflow, Python, Kubernetes",On-site,3,2025,2025-03-12
+HCL Kolkata,Deep Learning Engineer,Kolkata,Healthtech,7.7,Senior (5-8 yrs),41.3,"CNNs, Keras, PyTorch, TensorFlow, Python",Remote,7,2024,2024-07-24
+Mphasis,Machine Learning Engineer,Kolkata,E-commerce,7.9,Senior (5-8 yrs),43.9,"MLflow, PyTorch, Docker, SQL, Python",Hybrid,3,2025,2025-03-07
+Accenture Kolkata,Data Scientist,Kolkata,Edtech,1.3,Entry Level (0-2 yrs),13.4,"R, Power BI, Python",Hybrid,8,2024,2024-08-08
+Mu Sigma,Deep Learning Engineer,Bangalore,E-commerce,0.4,Entry Level (0-2 yrs),16.4,"PyTorch, Keras, TensorFlow",Hybrid,12,2025,2025-12-19
+LeadSquared,MLOps Engineer,Bangalore,Healthtech,1.8,Entry Level (0-2 yrs),17.8,"Docker, MLflow, Kubernetes, Airflow, Python",Hybrid,7,2025,2025-07-02
+Mindtree Kolkata,ML Platform Engineer,Kolkata,Cybersecurity,3.6,Mid Level (2-5 yrs),28.9,"Spark, Kafka, Docker, Scala",On-site,4,2025,2025-04-28
+Bounce,Deep Learning Engineer,Bangalore,E-commerce,10.2,Lead (8+ yrs),117.7,"Keras, PyTorch, CUDA, CNNs, Transformers",On-site,2,2025,2025-02-28
+Analyttica,LLM Engineer,Bangalore,E-commerce,5.2,Senior (5-8 yrs),41.3,"RAG, Python, Prompt Engineering, LangChain, OpenAI API",Hybrid,6,2025,2025-06-01
+Unacademy,LLM Engineer,Bangalore,Gaming,2.0,Entry Level (0-2 yrs),11.7,"Prompt Engineering, RAG, LangChain",Remote,9,2025,2025-09-25
+Fractal Analytics,Research Scientist,Bangalore,E-commerce,2.9,Mid Level (2-5 yrs),22.2,"Mathematics, Python, Arxiv, Research",On-site,7,2024,2024-07-19
+Accenture Kolkata,AI Engineer,Kolkata,E-commerce,1.1,Entry Level (0-2 yrs),13.0,"FastAPI, TensorFlow, PyTorch, Docker, AWS",On-site,4,2025,2025-04-18
+LeadSquared,MLOps Engineer,Bangalore,Logistics,1.6,Entry Level (0-2 yrs),17.6,"AWS, MLflow, GCP, Docker, Kubernetes",On-site,12,2025,2025-12-06
+Webel,ML Platform Engineer,Kolkata,Fintech,10.1,Lead (8+ yrs),108.7,"Scala, Databricks, Python",Hybrid,11,2024,2024-11-03
+Flipkart,NLP Engineer,Bangalore,Gaming,3.1,Mid Level (2-5 yrs),27.4,"LLMs, BERT, FastAPI, Python, PyTorch",On-site,9,2025,2025-09-18
+ITC Infotech,Research Scientist,Kolkata,Healthtech,7.0,Senior (5-8 yrs),54.2,"Python, Arxiv, Statistics",On-site,10,2025,2025-10-27
+Bounce,Data Analyst,Bangalore,Edtech,1.9,Entry Level (0-2 yrs),11.5,"Pandas, Python, Excel",Hybrid,11,2024,2024-11-03
+Mu Sigma,Research Scientist,Bangalore,Edtech,3.9,Mid Level (2-5 yrs),29.1,"Mathematics, Arxiv, Research",Remote,1,2024,2024-01-07
+Accenture Kolkata,AI Product Manager,Kolkata,Logistics,2.1,Mid Level (2-5 yrs),16.5,"Roadmapping, Analytics, Product Strategy, ML Concepts",On-site,4,2024,2024-04-25
+Mphasis,Data Analyst,Kolkata,Healthtech,9.2,Lead (8+ yrs),89.5,"Statistics, Tableau, Power BI, Excel, Python",Hybrid,12,2024,2024-12-17
+InMobi,Machine Learning Engineer,Bangalore,Fintech,0.5,Entry Level (0-2 yrs),6.9,"Docker, MLflow, SQL, PyTorch, Scikit-learn",Hybrid,8,2025,2025-08-08
+Mu Sigma,Data Analyst,Bangalore,Healthtech,1.2,Entry Level (0-2 yrs),10.6,"Excel, Python, SQL, Power BI, Pandas",On-site,11,2024,2024-11-24
+InMobi,Data Scientist,Bangalore,Gaming,1.9,Entry Level (0-2 yrs),11.3,"Python, R, Power BI, Tableau",Hybrid,9,2025,2025-09-04
+InMobi,Research Scientist,Bangalore,Edtech,1.2,Entry Level (0-2 yrs),9.9,"Python, Research, Mathematics, Statistics",Hybrid,9,2024,2024-09-19
+LeadSquared,Data Analyst,Bangalore,SaaS,0.5,Entry Level (0-2 yrs),9.2,"SQL, Python, Tableau",Hybrid,8,2024,2024-08-12
+PhonePe,LLM Engineer,Bangalore,Gaming,3.8,Mid Level (2-5 yrs),18.9,"LangChain, OpenAI API, Python",On-site,10,2025,2025-10-26
+Technocraft,MLOps Engineer,Kolkata,Logistics,4.5,Mid Level (2-5 yrs),28.0,"Docker, Kubernetes, AWS, GCP, MLflow",On-site,7,2025,2025-07-10
+Darwinbox,Deep Learning Engineer,Bangalore,E-commerce,11.1,Lead (8+ yrs),72.8,"Transformers, CUDA, TensorFlow, Python",Hybrid,9,2024,2024-09-22
+ITC Infotech,LLM Engineer,Kolkata,Cybersecurity,4.1,Mid Level (2-5 yrs),23.8,"FastAPI, Prompt Engineering, Python, Hugging Face",On-site,5,2024,2024-05-09
+Clevertap,Data Analyst,Bangalore,Fintech,5.2,Senior (5-8 yrs),59.7,"Power BI, Tableau, Statistics, Pandas",Hybrid,6,2024,2024-06-04
+Mindtree Kolkata,ML Platform Engineer,Kolkata,Edtech,3.9,Mid Level (2-5 yrs),15.9,"Databricks, Scala, Docker, Kafka, Spark",On-site,5,2024,2024-05-17
+Analyttica,AI Product Manager,Bangalore,Fintech,2.7,Mid Level (2-5 yrs),22.5,"Analytics, Roadmapping, SQL, ML Concepts",Hybrid,5,2025,2025-05-03
+MoEngage,AI Engineer,Bangalore,Cybersecurity,0.7,Entry Level (0-2 yrs),15.4,"FastAPI, TensorFlow, AWS, Python, PyTorch",On-site,5,2024,2024-05-26
+Flipkart,MLOps Engineer,Bangalore,Gaming,4.0,Mid Level (2-5 yrs),18.3,"Docker, Airflow, GCP, AWS, MLflow",Remote,4,2025,2025-04-21
+Darwinbox,ML Platform Engineer,Bangalore,Gaming,2.1,Mid Level (2-5 yrs),27.3,"Docker, Kubernetes, Scala",On-site,4,2024,2024-04-09
+IBM Kolkata,Data Scientist,Kolkata,SaaS,4.4,Mid Level (2-5 yrs),25.7,"SQL, R, Pandas, Python",Hybrid,8,2025,2025-08-20
+Mu Sigma,AI Product Manager,Bangalore,Healthtech,0.7,Entry Level (0-2 yrs),11.5,"Analytics, Python, Product Strategy",On-site,4,2025,2025-04-04
+Clevertap,AI Engineer,Bangalore,Healthtech,3.3,Mid Level (2-5 yrs),17.8,"FastAPI, PyTorch, AWS, Kubernetes",Hybrid,3,2024,2024-03-11
+Bengal Shrachi,Machine Learning Engineer,Kolkata,Cybersecurity,7.9,Senior (5-8 yrs),44.5,"Docker, PyTorch, MLflow",Hybrid,8,2025,2025-08-23
+Technocraft,AI Engineer,Kolkata,Healthtech,0.1,Entry Level (0-2 yrs),15.1,"Python, TensorFlow, PyTorch, Kubernetes",Hybrid,10,2025,2025-10-18
+Cloudleaf,Data Scientist,Bangalore,Edtech,1.1,Entry Level (0-2 yrs),17.9,"Power BI, Python, Pandas, R, Statistics",Hybrid,11,2024,2024-11-10
+ITC Infotech,Deep Learning Engineer,Kolkata,Logistics,1.7,Entry Level (0-2 yrs),7.0,"Transformers, PyTorch, CNNs",Remote,10,2025,2025-10-06
+Bounce,NLP Engineer,Bangalore,SaaS,7.4,Senior (5-8 yrs),47.1,"spaCy, LLMs, FastAPI, Hugging Face, BERT",On-site,5,2024,2024-05-05
+IBM Kolkata,Data Analyst,Kolkata,Healthtech,12.0,Lead (8+ yrs),110.7,"Pandas, Python, Statistics",Hybrid,4,2025,2025-04-16
+Darwinbox,Computer Vision Engineer,Bangalore,Logistics,3.1,Mid Level (2-5 yrs),16.5,"YOLO, TensorFlow, PyTorch",Hybrid,8,2025,2025-08-19
+Netmeds,LLM Engineer,Bangalore,Gaming,1.9,Entry Level (0-2 yrs),13.6,"OpenAI API, Python, RAG, Hugging Face, Prompt Engineering",Hybrid,8,2025,2025-08-11
+Capgemini Kolkata,Research Scientist,Kolkata,Cybersecurity,3.7,Mid Level (2-5 yrs),24.7,"LaTeX, Python, Arxiv, Statistics",On-site,3,2025,2025-03-15
+Sigmoid,NLP Engineer,Bangalore,SaaS,11.6,Lead (8+ yrs),111.8,"Hugging Face, spaCy, Python, FastAPI",On-site,11,2024,2024-11-02
+Ola,LLM Engineer,Bangalore,Healthtech,2.7,Mid Level (2-5 yrs),28.1,"Python, FastAPI, LangChain, Hugging Face, Prompt Engineering",Hybrid,9,2025,2025-09-01
+Byju's,Data Scientist,Bangalore,Edtech,9.7,Lead (8+ yrs),59.3,"R, Pandas, Python",On-site,6,2025,2025-06-05
+Rapido,AI Engineer,Bangalore,E-commerce,4.0,Mid Level (2-5 yrs),16.4,"Python, Docker, PyTorch, FastAPI, Kubernetes",Hybrid,3,2025,2025-03-20
+Urban Company,NLP Engineer,Bangalore,Healthtech,0.2,Entry Level (0-2 yrs),15.0,"FastAPI, BERT, spaCy, PyTorch, Hugging Face",On-site,11,2024,2024-11-08
+Navi Technologies,LLM Engineer,Bangalore,Gaming,4.3,Mid Level (2-5 yrs),28.8,"OpenAI API, LangChain, RAG, Prompt Engineering, FastAPI",On-site,1,2024,2024-01-16
+PhonePe,Deep Learning Engineer,Bangalore,Gaming,2.2,Mid Level (2-5 yrs),32.8,"TensorFlow, Transformers, PyTorch",Remote,10,2025,2025-10-12
+CRED,Deep Learning Engineer,Bangalore,Fintech,11.1,Lead (8+ yrs),51.2,"Python, TensorFlow, PyTorch",Remote,7,2025,2025-07-21
+Netmeds,Data Analyst,Bangalore,Edtech,3.2,Mid Level (2-5 yrs),27.8,"Power BI, Python, Excel, SQL, Pandas",Hybrid,4,2024,2024-04-18
+Cloudleaf,ML Platform Engineer,Bangalore,E-commerce,6.9,Senior (5-8 yrs),49.3,"Databricks, Docker, Spark, Python",On-site,7,2024,2024-07-15
+Swiggy,Computer Vision Engineer,Bangalore,Healthtech,4.0,Mid Level (2-5 yrs),18.5,"CUDA, OpenCV, Python",Hybrid,6,2025,2025-06-06
+MoEngage,Computer Vision Engineer,Bangalore,SaaS,5.4,Senior (5-8 yrs),57.0,"C++, YOLO, PyTorch, Python",Hybrid,10,2024,2024-10-16
+InMobi,Machine Learning Engineer,Bangalore,E-commerce,3.7,Mid Level (2-5 yrs),22.4,"Docker, Python, MLflow, SQL",Hybrid,1,2024,2024-01-28
+Infosys Kolkata,Machine Learning Engineer,Kolkata,E-commerce,3.1,Mid Level (2-5 yrs),18.0,"MLflow, SQL, PyTorch",On-site,7,2025,2025-07-09
+Bengal Shrachi,MLOps Engineer,Kolkata,Gaming,1.3,Entry Level (0-2 yrs),6.6,"GCP, Airflow, Python",On-site,8,2025,2025-08-25
+Capgemini Kolkata,Data Scientist,Kolkata,Logistics,2.0,Mid Level (2-5 yrs),19.0,"Power BI, SQL, Statistics, R, Pandas",Hybrid,8,2024,2024-08-24
+IBM Kolkata,NLP Engineer,Kolkata,Gaming,1.9,Entry Level (0-2 yrs),6.3,"spaCy, FastAPI, Python, PyTorch, LLMs",Hybrid,12,2025,2025-12-04
+PhonePe,Data Analyst,Bangalore,Gaming,2.2,Mid Level (2-5 yrs),34.9,"Excel, SQL, Pandas, Python, Statistics",Hybrid,6,2025,2025-06-24
+Razorpay,Research Scientist,Bangalore,SaaS,1.6,Entry Level (0-2 yrs),6.9,"Python, Mathematics, PyTorch, Statistics, LaTeX",Remote,7,2025,2025-07-11
+PhonePe,Data Scientist,Bangalore,Cybersecurity,8.5,Lead (8+ yrs),103.9,"R, Python, Power BI",Hybrid,7,2024,2024-07-18
+Netmeds,NLP Engineer,Bangalore,Fintech,3.4,Mid Level (2-5 yrs),32.0,"Hugging Face, FastAPI, spaCy",On-site,6,2024,2024-06-03
+InMobi,Data Analyst,Bangalore,E-commerce,4.0,Mid Level (2-5 yrs),20.2,"SQL, Tableau, Pandas",On-site,2,2024,2024-02-04
+Rapido,NLP Engineer,Bangalore,Fintech,1.6,Entry Level (0-2 yrs),10.5,"FastAPI, Python, LLMs, spaCy, PyTorch",Remote,4,2025,2025-04-26
+Dunzo,MLOps Engineer,Bangalore,Gaming,1.9,Entry Level (0-2 yrs),6.6,"MLflow, AWS, GCP, Airflow, Python",Hybrid,3,2025,2025-03-07
+Cognizant Kolkata,Computer Vision Engineer,Kolkata,Cybersecurity,2.4,Mid Level (2-5 yrs),27.3,"OpenCV, CUDA, PyTorch, YOLO, C++",On-site,5,2025,2025-05-05
+Darwinbox,Research Scientist,Bangalore,Cybersecurity,2.0,Entry Level (0-2 yrs),12.5,"Mathematics, LaTeX, Research",Hybrid,8,2025,2025-08-19
+Mu Sigma,Computer Vision Engineer,Bangalore,E-commerce,0.6,Entry Level (0-2 yrs),8.6,"Python, YOLO, TensorFlow, PyTorch",Remote,2,2024,2024-02-22
+Analyttica,LLM Engineer,Bangalore,Logistics,2.0,Entry Level (0-2 yrs),8.6,"OpenAI API, LangChain, Prompt Engineering, RAG",Hybrid,12,2025,2025-12-19
+Clevertap,MLOps Engineer,Bangalore,SaaS,10.3,Lead (8+ yrs),89.4,"GCP, MLflow, Airflow",On-site,1,2024,2024-01-02
+PhonePe,Machine Learning Engineer,Bangalore,Healthtech,2.0,Mid Level (2-5 yrs),33.4,"Docker, Scikit-learn, TensorFlow",Remote,6,2024,2024-06-01
+Clevertap,AI Engineer,Bangalore,Edtech,7.5,Senior (5-8 yrs),55.8,"TensorFlow, Kubernetes, FastAPI",On-site,6,2024,2024-06-06
+Sigmoid,ML Platform Engineer,Bangalore,Healthtech,10.6,Lead (8+ yrs),62.2,"Databricks, Kubernetes, Kafka, Spark, Scala",On-site,12,2025,2025-12-05
+Flipkart,LLM Engineer,Bangalore,E-commerce,9.6,Lead (8+ yrs),119.6,"Python, LangChain, RAG, OpenAI API, Hugging Face",Hybrid,2,2025,2025-02-05
+Zomato,NLP Engineer,Bangalore,Cybersecurity,0.6,Entry Level (0-2 yrs),13.6,"PyTorch, FastAPI, spaCy",On-site,4,2024,2024-04-23
+Freshworks,Data Scientist,Bangalore,Logistics,5.1,Senior (5-8 yrs),43.1,"R, Pandas, Tableau, Statistics",Hybrid,2,2025,2025-02-26
+Mindtree Kolkata,ML Platform Engineer,Kolkata,SaaS,0.9,Entry Level (0-2 yrs),15.6,"Kafka, Python, Scala",Remote,2,2025,2025-02-06
+TCS Kolkata,LLM Engineer,Kolkata,Gaming,1.9,Entry Level (0-2 yrs),17.7,"RAG, FastAPI, Hugging Face, Python",Remote,3,2025,2025-03-06
+Byju's,NLP Engineer,Bangalore,Edtech,9.6,Lead (8+ yrs),88.8,"LLMs, spaCy, FastAPI, PyTorch, Python",On-site,10,2025,2025-10-05
+Flipkart,Data Analyst,Bangalore,Healthtech,1.6,Entry Level (0-2 yrs),13.5,"Python, SQL, Pandas, Statistics",Hybrid,2,2025,2025-02-28
+Bounce,Data Analyst,Bangalore,Logistics,4.7,Mid Level (2-5 yrs),20.3,"Power BI, Tableau, Python, Excel, Statistics",On-site,1,2025,2025-01-15
+PhonePe,Computer Vision Engineer,Bangalore,Gaming,2.5,Mid Level (2-5 yrs),28.9,"Python, CUDA, PyTorch",Remote,10,2024,2024-10-18
+Mu Sigma,Research Scientist,Bangalore,Edtech,3.6,Mid Level (2-5 yrs),32.3,"Statistics, PyTorch, Mathematics, Research",On-site,12,2024,2024-12-17
+Quantiphi,AI Product Manager,Bangalore,Healthtech,3.9,Mid Level (2-5 yrs),17.4,"SQL, Analytics, Roadmapping, Product Strategy",On-site,2,2025,2025-02-07
+Mindtree Kolkata,AI Engineer,Kolkata,Gaming,5.8,Senior (5-8 yrs),57.3,"Python, FastAPI, Docker",Hybrid,5,2025,2025-05-28
+Clevertap,AI Product Manager,Bangalore,Edtech,4.3,Mid Level (2-5 yrs),17.3,"SQL, Roadmapping, Product Strategy",Hybrid,2,2025,2025-02-28
+InMobi,Data Analyst,Bangalore,Healthtech,1.3,Entry Level (0-2 yrs),12.9,"SQL, Python, Excel, Tableau",Hybrid,11,2025,2025-11-02
+Dunzo,MLOps Engineer,Bangalore,SaaS,2.1,Mid Level (2-5 yrs),24.5,"Kubernetes, Python, GCP, Airflow",On-site,8,2024,2024-08-28
+Ola,LLM Engineer,Bangalore,Cybersecurity,4.5,Mid Level (2-5 yrs),20.4,"RAG, Prompt Engineering, Python, LangChain",On-site,7,2025,2025-07-25
+InMobi,Machine Learning Engineer,Bangalore,E-commerce,2.5,Mid Level (2-5 yrs),21.2,"PyTorch, Scikit-learn, MLflow, Python, Docker",Remote,4,2024,2024-04-08
+Swiggy,MLOps Engineer,Bangalore,Logistics,5.8,Senior (5-8 yrs),54.7,"MLflow, AWS, Python, Airflow, GCP",Hybrid,8,2024,2024-08-28
+Analyttica,MLOps Engineer,Bangalore,Healthtech,1.7,Entry Level (0-2 yrs),9.1,"Python, Kubernetes, GCP, MLflow, Airflow",Remote,4,2024,2024-04-21
+Unacademy,Computer Vision Engineer,Bangalore,Fintech,3.5,Mid Level (2-5 yrs),32.3,"Python, YOLO, OpenCV, TensorFlow, PyTorch",On-site,10,2025,2025-10-23
+Mindtree Kolkata,Computer Vision Engineer,Kolkata,Edtech,3.1,Mid Level (2-5 yrs),22.0,"OpenCV, YOLO, PyTorch, CUDA",On-site,11,2025,2025-11-18
+Navi Technologies,Computer Vision Engineer,Bangalore,SaaS,0.2,Entry Level (0-2 yrs),6.8,"CUDA, PyTorch, C++, TensorFlow",On-site,9,2024,2024-09-02
+IBM Kolkata,AI Product Manager,Kolkata,SaaS,3.0,Mid Level (2-5 yrs),17.8,"Analytics, ML Concepts, Python",Remote,7,2025,2025-07-24
+Clevertap,AI Product Manager,Bangalore,Healthtech,6.0,Senior (5-8 yrs),51.4,"Roadmapping, ML Concepts, Python, Analytics, SQL",Hybrid,9,2024,2024-09-10
+Meesho,LLM Engineer,Bangalore,E-commerce,1.6,Entry Level (0-2 yrs),15.2,"Prompt Engineering, OpenAI API, Python",On-site,12,2025,2025-12-14
+Capgemini Kolkata,MLOps Engineer,Kolkata,Cybersecurity,0.6,Entry Level (0-2 yrs),16.2,"Python, AWS, Airflow, GCP",Remote,9,2024,2024-09-28
+Quantiphi,Computer Vision Engineer,Bangalore,Cybersecurity,4.6,Mid Level (2-5 yrs),18.0,"PyTorch, YOLO, TensorFlow",On-site,12,2024,2024-12-25
+Byju's,ML Platform Engineer,Bangalore,Cybersecurity,9.3,Lead (8+ yrs),54.1,"Kafka, Spark, Databricks, Kubernetes",Hybrid,2,2024,2024-02-20
+Sigmoid,Data Analyst,Bangalore,E-commerce,3.4,Mid Level (2-5 yrs),15.1,"Python, Pandas, Excel, SQL, Statistics",On-site,1,2024,2024-01-08
+InMobi,Computer Vision Engineer,Bangalore,SaaS,0.8,Entry Level (0-2 yrs),13.1,"Python, C++, PyTorch",Hybrid,9,2025,2025-09-14
+TCS Kolkata,MLOps Engineer,Kolkata,E-commerce,10.0,Lead (8+ yrs),102.5,"GCP, MLflow, Python",On-site,3,2024,2024-03-24
+Quantiphi,AI Engineer,Bangalore,Fintech,1.4,Entry Level (0-2 yrs),15.5,"Kubernetes, TensorFlow, Docker, Python",Hybrid,11,2024,2024-11-02
+Sigmoid,Deep Learning Engineer,Bangalore,SaaS,3.6,Mid Level (2-5 yrs),24.5,"PyTorch, CNNs, Python",Hybrid,2,2025,2025-02-20
+Meesho,Data Analyst,Bangalore,Cybersecurity,5.3,Senior (5-8 yrs),51.6,"Excel, SQL, Pandas",On-site,4,2025,2025-04-27
+Unacademy,MLOps Engineer,Bangalore,E-commerce,5.9,Senior (5-8 yrs),31.2,"Docker, AWS, MLflow, Kubernetes",On-site,11,2024,2024-11-04
+Mindtree Kolkata,Deep Learning Engineer,Kolkata,SaaS,0.2,Entry Level (0-2 yrs),12.1,"CNNs, Python, TensorFlow, PyTorch, CUDA",On-site,1,2024,2024-01-27
+Swiggy,Computer Vision Engineer,Bangalore,Healthtech,4.0,Mid Level (2-5 yrs),23.5,"Python, C++, CUDA",Hybrid,3,2025,2025-03-12
+Bengal Shrachi,Computer Vision Engineer,Kolkata,Cybersecurity,5.3,Senior (5-8 yrs),54.4,"Python, YOLO, CUDA",On-site,7,2025,2025-07-26
+Dunzo,AI Engineer,Bangalore,Cybersecurity,1.4,Entry Level (0-2 yrs),6.7,"Python, FastAPI, Docker",Hybrid,11,2025,2025-11-06
+Netmeds,MLOps Engineer,Bangalore,Cybersecurity,4.6,Mid Level (2-5 yrs),32.6,"Docker, MLflow, AWS, Python, GCP",On-site,5,2025,2025-05-01
+LeadSquared,Research Scientist,Bangalore,E-commerce,6.7,Senior (5-8 yrs),47.0,"Arxiv, Research, Statistics, Python, PyTorch",Hybrid,11,2025,2025-11-05
+Webel,AI Product Manager,Kolkata,Logistics,1.3,Entry Level (0-2 yrs),7.9,"ML Concepts, SQL, Product Strategy, Roadmapping",On-site,5,2024,2024-05-17
+Darwinbox,Data Analyst,Bangalore,Edtech,2.7,Mid Level (2-5 yrs),24.2,"Tableau, SQL, Statistics, Power BI, Python",Remote,12,2024,2024-12-04
+Swiggy,Research Scientist,Bangalore,Cybersecurity,4.5,Mid Level (2-5 yrs),30.8,"LaTeX, Research, Statistics, PyTorch, Arxiv",Remote,6,2024,2024-06-27
+Fractal Analytics,MLOps Engineer,Bangalore,E-commerce,3.9,Mid Level (2-5 yrs),24.5,"Kubernetes, AWS, MLflow, Python, Airflow",On-site,6,2025,2025-06-18
+Clevertap,Data Scientist,Bangalore,E-commerce,0.3,Entry Level (0-2 yrs),7.7,"Tableau, Power BI, Pandas, Python, R",On-site,7,2024,2024-07-15
+Infosys Kolkata,LLM Engineer,Kolkata,Cybersecurity,1.5,Entry Level (0-2 yrs),6.6,"FastAPI, Prompt Engineering, RAG, Python, LangChain",Hybrid,9,2024,2024-09-16
+MoEngage,Machine Learning Engineer,Bangalore,Healthtech,3.3,Mid Level (2-5 yrs),26.7,"Docker, Scikit-learn, MLflow, SQL, TensorFlow",On-site,11,2025,2025-11-17
+HCL Kolkata,AI Product Manager,Kolkata,Gaming,11.0,Lead (8+ yrs),69.2,"Python, ML Concepts, SQL, Product Strategy",Hybrid,12,2025,2025-12-27
+Urban Company,MLOps Engineer,Bangalore,Logistics,7.8,Senior (5-8 yrs),49.0,"Docker, Airflow, Kubernetes",Remote,3,2024,2024-03-17
+Darwinbox,MLOps Engineer,Bangalore,Fintech,7.3,Senior (5-8 yrs),46.9,"Airflow, AWS, MLflow, Kubernetes, Docker",Hybrid,1,2025,2025-01-05
+Swiggy,NLP Engineer,Bangalore,Fintech,1.6,Entry Level (0-2 yrs),17.8,"spaCy, Hugging Face, Python, PyTorch, LLMs",On-site,8,2024,2024-08-20
+Accenture Kolkata,Research Scientist,Kolkata,Fintech,7.2,Senior (5-8 yrs),46.8,"Statistics, LaTeX, Research",Remote,7,2025,2025-07-26
+Capgemini Kolkata,Research Scientist,Kolkata,E-commerce,1.5,Entry Level (0-2 yrs),8.4,"Arxiv, PyTorch, Research, LaTeX",On-site,3,2024,2024-03-06
+Accenture Kolkata,Research Scientist,Kolkata,Fintech,0.1,Entry Level (0-2 yrs),9.3,"PyTorch, Arxiv, Statistics, Research",On-site,12,2024,2024-12-02
+Byju's,AI Product Manager,Bangalore,E-commerce,1.9,Entry Level (0-2 yrs),13.4,"Python, ML Concepts, Analytics, Product Strategy, SQL",Remote,9,2024,2024-09-26
+Sigmoid,Research Scientist,Bangalore,Logistics,2.3,Mid Level (2-5 yrs),19.4,"LaTeX, Research, Arxiv",On-site,10,2025,2025-10-18
+Mindtree Kolkata,Machine Learning Engineer,Kolkata,Logistics,0.7,Entry Level (0-2 yrs),8.9,"MLflow, Docker, Scikit-learn, Python, TensorFlow",On-site,2,2025,2025-02-09
+Ola,Machine Learning Engineer,Bangalore,E-commerce,11.3,Lead (8+ yrs),76.2,"PyTorch, Docker, Python, TensorFlow, SQL",On-site,2,2024,2024-02-06
+IBM Kolkata,Research Scientist,Kolkata,Gaming,3.9,Mid Level (2-5 yrs),19.2,"Arxiv, PyTorch, Mathematics, Python, Statistics",Hybrid,2,2024,2024-02-01
+Byju's,Machine Learning Engineer,Bangalore,Gaming,0.1,Entry Level (0-2 yrs),15.5,"Python, MLflow, Scikit-learn, TensorFlow, SQL",Hybrid,7,2025,2025-07-11
+LeadSquared,Data Scientist,Bangalore,Edtech,3.9,Mid Level (2-5 yrs),27.4,"Statistics, Python, Tableau, SQL, Pandas",On-site,11,2025,2025-11-20
+Netmeds,Deep Learning Engineer,Bangalore,Gaming,4.5,Mid Level (2-5 yrs),15.6,"Keras, PyTorch, CNNs",Hybrid,9,2025,2025-09-21
+LeadSquared,LLM Engineer,Bangalore,Gaming,4.9,Mid Level (2-5 yrs),15.2,"LangChain, Python, Prompt Engineering, RAG, OpenAI API",Hybrid,2,2025,2025-02-07
+Dunzo,LLM Engineer,Bangalore,SaaS,0.8,Entry Level (0-2 yrs),13.8,"LangChain, FastAPI, Prompt Engineering, RAG, OpenAI API",On-site,3,2024,2024-03-28
+Webel,Deep Learning Engineer,Kolkata,Logistics,2.2,Mid Level (2-5 yrs),28.4,"Python, PyTorch, Keras, CUDA",On-site,11,2024,2024-11-04
+Zomato,NLP Engineer,Bangalore,Logistics,0.9,Entry Level (0-2 yrs),13.4,"FastAPI, LLMs, Hugging Face, spaCy",Remote,3,2024,2024-03-11
+PhonePe,LLM Engineer,Bangalore,Cybersecurity,6.3,Senior (5-8 yrs),55.2,"Prompt Engineering, FastAPI, OpenAI API",Hybrid,6,2025,2025-06-16
+CRED,ML Platform Engineer,Bangalore,Edtech,4.5,Mid Level (2-5 yrs),32.2,"Kubernetes, Spark, Kafka",Hybrid,1,2024,2024-01-27
+Mu Sigma,AI Product Manager,Bangalore,SaaS,0.1,Entry Level (0-2 yrs),9.1,"ML Concepts, SQL, Python, Roadmapping, Product Strategy",On-site,9,2024,2024-09-13
+Flipkart,ML Platform Engineer,Bangalore,Healthtech,1.9,Entry Level (0-2 yrs),17.8,"Spark, Kubernetes, Scala, Docker, Python",Hybrid,10,2024,2024-10-24
+InMobi,Machine Learning Engineer,Bangalore,Gaming,1.0,Entry Level (0-2 yrs),6.8,"Scikit-learn, Python, Docker, TensorFlow",Hybrid,8,2024,2024-08-02
+Capgemini Kolkata,Data Scientist,Kolkata,Gaming,6.6,Senior (5-8 yrs),54.9,"SQL, Statistics, Tableau, R, Pandas",On-site,11,2024,2024-11-17
+slice,NLP Engineer,Bangalore,Healthtech,3.1,Mid Level (2-5 yrs),32.4,"PyTorch, BERT, LLMs, Python",Hybrid,4,2024,2024-04-17
+Unacademy,AI Engineer,Bangalore,Logistics,0.7,Entry Level (0-2 yrs),14.6,"Kubernetes, PyTorch, FastAPI",Hybrid,8,2025,2025-08-16
+CRED,ML Platform Engineer,Bangalore,Healthtech,5.1,Senior (5-8 yrs),31.3,"Kubernetes, Spark, Databricks, Python, Kafka",On-site,5,2024,2024-05-17
+Bengal Shrachi,AI Product Manager,Kolkata,Cybersecurity,4.6,Mid Level (2-5 yrs),29.6,"Product Strategy, SQL, ML Concepts, Python",Remote,3,2024,2024-03-27
+Meesho,AI Product Manager,Bangalore,Edtech,5.5,Senior (5-8 yrs),49.8,"SQL, Python, ML Concepts, Roadmapping",On-site,7,2024,2024-07-04
+Quantiphi,Research Scientist,Bangalore,Fintech,4.5,Mid Level (2-5 yrs),27.1,"Mathematics, Statistics, LaTeX",Remote,9,2024,2024-09-03
+Meesho,AI Product Manager,Bangalore,Gaming,2.0,Mid Level (2-5 yrs),33.8,"Analytics, ML Concepts, Roadmapping, SQL, Product Strategy",On-site,8,2025,2025-08-12
+MoEngage,LLM Engineer,Bangalore,Gaming,3.3,Mid Level (2-5 yrs),20.1,"FastAPI, Python, OpenAI API",On-site,1,2024,2024-01-19
+Quantiphi,Machine Learning Engineer,Bangalore,SaaS,2.6,Mid Level (2-5 yrs),31.1,"TensorFlow, Python, Scikit-learn, PyTorch",On-site,9,2025,2025-09-19
+Freshworks,ML Platform Engineer,Bangalore,SaaS,2.6,Mid Level (2-5 yrs),26.0,"Docker, Spark, Kafka, Scala, Databricks",Hybrid,12,2025,2025-12-24
+Urban Company,ML Platform Engineer,Bangalore,Gaming,0.5,Entry Level (0-2 yrs),15.4,"Python, Spark, Kubernetes",Hybrid,9,2024,2024-09-06
+Darwinbox,Machine Learning Engineer,Bangalore,Logistics,7.5,Senior (5-8 yrs),44.2,"PyTorch, Python, SQL, TensorFlow, MLflow",On-site,1,2025,2025-01-13
+Quantiphi,Computer Vision Engineer,Bangalore,Fintech,6.8,Senior (5-8 yrs),58.4,"CUDA, YOLO, C++",On-site,11,2025,2025-11-07
+Navi Technologies,Research Scientist,Bangalore,Healthtech,2.7,Mid Level (2-5 yrs),18.4,"Research, PyTorch, Python",On-site,5,2025,2025-05-12
+Mu Sigma,AI Product Manager,Bangalore,Logistics,0.0,Entry Level (0-2 yrs),14.4,"Roadmapping, Python, Analytics",Remote,5,2024,2024-05-20
+Technocraft,Data Analyst,Kolkata,SaaS,2.8,Mid Level (2-5 yrs),23.1,"Power BI, SQL, Statistics",On-site,2,2025,2025-02-18
+Bengal Shrachi,Computer Vision Engineer,Kolkata,Cybersecurity,4.9,Mid Level (2-5 yrs),26.3,"C++, PyTorch, YOLO",Remote,1,2025,2025-01-04
+Mu Sigma,ML Platform Engineer,Bangalore,SaaS,5.7,Senior (5-8 yrs),51.0,"Docker, Kafka, Kubernetes, Python",On-site,2,2025,2025-02-22
+Byju's,Data Scientist,Bangalore,E-commerce,2.5,Mid Level (2-5 yrs),21.3,"Statistics, SQL, R",Hybrid,4,2024,2024-04-24
+Freshworks,NLP Engineer,Bangalore,Cybersecurity,1.7,Entry Level (0-2 yrs),16.0,"Hugging Face, Python, FastAPI, LLMs",Hybrid,9,2024,2024-09-28
+Navi Technologies,MLOps Engineer,Bangalore,Gaming,5.0,Mid Level (2-5 yrs),32.9,"MLflow, Docker, Airflow, Kubernetes",On-site,10,2024,2024-10-02
+Sigmoid,Deep Learning Engineer,Bangalore,Cybersecurity,8.1,Lead (8+ yrs),74.3,"Transformers, PyTorch, CUDA, Python, TensorFlow",On-site,1,2024,2024-01-22
+Cloudleaf,Data Scientist,Bangalore,Logistics,1.2,Entry Level (0-2 yrs),9.1,"SQL, R, Power BI, Pandas, Statistics",On-site,8,2025,2025-08-07
+Netmeds,MLOps Engineer,Bangalore,SaaS,3.2,Mid Level (2-5 yrs),24.0,"Docker, Airflow, GCP, Python, Kubernetes",Hybrid,9,2025,2025-09-28
+Meesho,LLM Engineer,Bangalore,Cybersecurity,1.6,Entry Level (0-2 yrs),8.1,"LangChain, Prompt Engineering, RAG, OpenAI API",On-site,9,2024,2024-09-13
+CRED,Machine Learning Engineer,Bangalore,SaaS,0.5,Entry Level (0-2 yrs),16.1,"PyTorch, SQL, TensorFlow",On-site,9,2025,2025-09-12
+Razorpay,MLOps Engineer,Bangalore,Logistics,7.9,Senior (5-8 yrs),36.0,"AWS, GCP, Airflow, Docker, MLflow",On-site,9,2025,2025-09-25
+Dunzo,Data Scientist,Bangalore,Gaming,2.9,Mid Level (2-5 yrs),27.6,"Power BI, R, SQL",Hybrid,10,2025,2025-10-28
+Wipro Kolkata,AI Engineer,Kolkata,Logistics,0.6,Entry Level (0-2 yrs),13.8,"TensorFlow, Docker, FastAPI, AWS, PyTorch",Hybrid,9,2025,2025-09-14
+Urban Company,Machine Learning Engineer,Bangalore,Gaming,0.5,Entry Level (0-2 yrs),9.0,"SQL, Docker, Python, Scikit-learn, MLflow",On-site,2,2025,2025-02-18
+Netmeds,Data Analyst,Bangalore,E-commerce,5.0,Mid Level (2-5 yrs),17.1,"Python, SQL, Tableau, Excel, Pandas",Hybrid,8,2024,2024-08-05
+CRED,Machine Learning Engineer,Bangalore,Healthtech,0.7,Entry Level (0-2 yrs),17.0,"PyTorch, MLflow, TensorFlow, Docker",Remote,12,2024,2024-12-19
+Darwinbox,LLM Engineer,Bangalore,E-commerce,3.7,Mid Level (2-5 yrs),25.5,"RAG, OpenAI API, Prompt Engineering, Hugging Face, FastAPI",Hybrid,8,2025,2025-08-12
+Meesho,Computer Vision Engineer,Bangalore,Fintech,1.0,Entry Level (0-2 yrs),15.1,"PyTorch, C++, YOLO",Hybrid,8,2025,2025-08-10
+Sigmoid,Computer Vision Engineer,Bangalore,Gaming,4.4,Mid Level (2-5 yrs),26.0,"YOLO, TensorFlow, C++",On-site,12,2025,2025-12-27
+Freshworks,Data Scientist,Bangalore,SaaS,2.7,Mid Level (2-5 yrs),30.3,"Power BI, Tableau, SQL, Statistics, Pandas",Hybrid,2,2024,2024-02-05
+Darwinbox,Deep Learning Engineer,Bangalore,Fintech,2.8,Mid Level (2-5 yrs),27.5,"TensorFlow, Python, PyTorch",Remote,1,2024,2024-01-04
+Meesho,LLM Engineer,Bangalore,Gaming,2.0,Mid Level (2-5 yrs),16.8,"Hugging Face, LangChain, OpenAI API",On-site,8,2025,2025-08-15
+Swiggy,MLOps Engineer,Bangalore,Healthtech,1.5,Entry Level (0-2 yrs),7.8,"GCP, MLflow, Python, AWS",On-site,5,2025,2025-05-27
+Netmeds,LLM Engineer,Bangalore,E-commerce,1.5,Entry Level (0-2 yrs),11.3,"Python, LangChain, Hugging Face, FastAPI, OpenAI API",Hybrid,11,2025,2025-11-11
+MoEngage,Machine Learning Engineer,Bangalore,Fintech,6.6,Senior (5-8 yrs),33.7,"SQL, TensorFlow, Scikit-learn, Docker",Remote,4,2024,2024-04-08
+Byju's,Machine Learning Engineer,Bangalore,Cybersecurity,0.6,Entry Level (0-2 yrs),7.4,"Python, Docker, MLflow",Hybrid,3,2025,2025-03-25
+CRED,Deep Learning Engineer,Bangalore,Edtech,1.2,Entry Level (0-2 yrs),17.2,"Python, Transformers, TensorFlow, PyTorch, Keras",On-site,4,2025,2025-04-18
+IBM Kolkata,MLOps Engineer,Kolkata,Cybersecurity,6.3,Senior (5-8 yrs),35.8,"MLflow, Kubernetes, Docker, AWS, Python",Hybrid,9,2025,2025-09-18
+Unacademy,AI Product Manager,Bangalore,Healthtech,0.7,Entry Level (0-2 yrs),14.8,"Roadmapping, Analytics, SQL, Product Strategy",Hybrid,5,2025,2025-05-15
+Darwinbox,Research Scientist,Bangalore,Edtech,2.6,Mid Level (2-5 yrs),15.4,"Arxiv, Statistics, PyTorch, Research",Hybrid,9,2025,2025-09-07
+Tiger Analytics,Research Scientist,Bangalore,Fintech,0.6,Entry Level (0-2 yrs),10.9,"Python, Arxiv, Statistics, LaTeX",Hybrid,3,2024,2024-03-28
+Razorpay,Deep Learning Engineer,Bangalore,Fintech,0.1,Entry Level (0-2 yrs),13.7,"CNNs, CUDA, Keras, TensorFlow",On-site,10,2024,2024-10-01
+Infosys Kolkata,ML Platform Engineer,Kolkata,Fintech,4.7,Mid Level (2-5 yrs),16.6,"Python, Kafka, Kubernetes, Docker, Spark",Hybrid,5,2024,2024-05-24
+Ola,Data Scientist,Bangalore,E-commerce,11.8,Lead (8+ yrs),56.8,"R, Statistics, Pandas, Power BI, Python",Hybrid,3,2025,2025-03-24
+Darwinbox,AI Product Manager,Bangalore,Logistics,3.4,Mid Level (2-5 yrs),28.3,"SQL, Analytics, ML Concepts",Hybrid,9,2025,2025-09-12
+Webel,MLOps Engineer,Kolkata,SaaS,6.2,Senior (5-8 yrs),49.0,"Kubernetes, Airflow, Docker, AWS, MLflow",On-site,8,2025,2025-08-13
+Swiggy,Computer Vision Engineer,Bangalore,Logistics,3.6,Mid Level (2-5 yrs),34.9,"Python, PyTorch, OpenCV, TensorFlow",On-site,12,2025,2025-12-18
+Cloudleaf,AI Product Manager,Bangalore,E-commerce,0.1,Entry Level (0-2 yrs),10.3,"Python, Analytics, SQL",On-site,5,2024,2024-05-19
+slice,NLP Engineer,Bangalore,Edtech,7.2,Senior (5-8 yrs),53.8,"BERT, FastAPI, LLMs",Hybrid,5,2024,2024-05-24
+HCL Kolkata,Data Scientist,Kolkata,Gaming,7.8,Senior (5-8 yrs),40.0,"Pandas, Python, R, Tableau",On-site,9,2024,2024-09-11
+Meesho,MLOps Engineer,Bangalore,Gaming,2.7,Mid Level (2-5 yrs),16.0,"MLflow, GCP, Airflow, Python, AWS",On-site,7,2024,2024-07-05
+Tiger Analytics,AI Product Manager,Bangalore,Cybersecurity,6.6,Senior (5-8 yrs),37.9,"Roadmapping, ML Concepts, SQL, Product Strategy",Hybrid,8,2025,2025-08-21
+Analyttica,AI Product Manager,Bangalore,Gaming,10.1,Lead (8+ yrs),67.0,"ML Concepts, Python, Product Strategy, Analytics",Hybrid,6,2024,2024-06-11
+Darwinbox,Machine Learning Engineer,Bangalore,E-commerce,5.5,Senior (5-8 yrs),40.5,"MLflow, Scikit-learn, PyTorch, Python",On-site,6,2024,2024-06-25
+Zomato,Data Scientist,Bangalore,Logistics,5.7,Senior (5-8 yrs),48.6,"Power BI, SQL, Python",Hybrid,2,2025,2025-02-15
+Byju's,NLP Engineer,Bangalore,Fintech,5.6,Senior (5-8 yrs),46.4,"LLMs, BERT, PyTorch, Hugging Face",On-site,11,2024,2024-11-09
+Ola,NLP Engineer,Bangalore,Logistics,6.9,Senior (5-8 yrs),31.6,"Python, PyTorch, BERT, spaCy, LLMs",Remote,1,2025,2025-01-28
+HCL Kolkata,NLP Engineer,Kolkata,Healthtech,10.0,Lead (8+ yrs),99.7,"BERT, LLMs, FastAPI, Python",On-site,8,2024,2024-08-02
+Quantiphi,Computer Vision Engineer,Bangalore,E-commerce,0.8,Entry Level (0-2 yrs),7.9,"CUDA, PyTorch, C++, TensorFlow",Remote,9,2025,2025-09-26
+Freshworks,Data Analyst,Bangalore,Healthtech,7.4,Senior (5-8 yrs),30.9,"Excel, Python, Pandas, Statistics, Power BI",On-site,7,2024,2024-07-14
+Meesho,Data Analyst,Bangalore,SaaS,11.6,Lead (8+ yrs),73.0,"Python, Statistics, Pandas, Power BI, SQL",Hybrid,9,2024,2024-09-14
+IBM Kolkata,AI Engineer,Kolkata,Healthtech,3.7,Mid Level (2-5 yrs),18.2,"Docker, AWS, Python",On-site,3,2024,2024-03-25
+Sigmoid,Data Analyst,Bangalore,Healthtech,1.5,Entry Level (0-2 yrs),15.9,"Pandas, Excel, Python, Power BI, SQL",On-site,10,2025,2025-10-20
+PhonePe,AI Product Manager,Bangalore,Healthtech,1.4,Entry Level (0-2 yrs),10.3,"ML Concepts, SQL, Analytics, Python, Roadmapping",Remote,8,2025,2025-08-05
+PhonePe,Machine Learning Engineer,Bangalore,Edtech,4.9,Mid Level (2-5 yrs),33.5,"Scikit-learn, SQL, Docker, MLflow",On-site,8,2025,2025-08-23
+Fractal Analytics,NLP Engineer,Bangalore,Edtech,4.3,Mid Level (2-5 yrs),27.2,"FastAPI, spaCy, BERT, Python",Hybrid,1,2024,2024-01-17
+MoEngage,Machine Learning Engineer,Bangalore,Gaming,3.5,Mid Level (2-5 yrs),27.6,"Scikit-learn, TensorFlow, PyTorch",Remote,5,2025,2025-05-06
+Navi Technologies,Machine Learning Engineer,Bangalore,Healthtech,4.7,Mid Level (2-5 yrs),24.3,"PyTorch, Python, MLflow, SQL, Docker",On-site,6,2025,2025-06-01
+Cloudleaf,LLM Engineer,Bangalore,Edtech,7.6,Senior (5-8 yrs),32.7,"Prompt Engineering, FastAPI, LangChain, Python",On-site,8,2025,2025-08-03
+Mu Sigma,LLM Engineer,Bangalore,Logistics,6.5,Senior (5-8 yrs),58.5,"RAG, Hugging Face, Python, LangChain",Hybrid,11,2024,2024-11-06
+TCS Kolkata,LLM Engineer,Kolkata,Healthtech,0.6,Entry Level (0-2 yrs),14.8,"OpenAI API, Prompt Engineering, LangChain, Python",Remote,1,2025,2025-01-01
+Urban Company,Deep Learning Engineer,Bangalore,Cybersecurity,2.0,Mid Level (2-5 yrs),32.7,"PyTorch, Keras, CUDA",Hybrid,2,2024,2024-02-08
+Cognizant Kolkata,AI Product Manager,Kolkata,Fintech,4.5,Mid Level (2-5 yrs),19.2,"SQL, Product Strategy, Python",On-site,1,2025,2025-01-11
+ITC Infotech,Data Scientist,Kolkata,Logistics,2.5,Mid Level (2-5 yrs),28.4,"Tableau, Power BI, Statistics, R, Pandas",Remote,2,2025,2025-02-11
+Mu Sigma,Data Scientist,Bangalore,Gaming,7.5,Senior (5-8 yrs),31.9,"R, Python, SQL, Statistics",Hybrid,12,2024,2024-12-20
+Cloudleaf,LLM Engineer,Bangalore,Logistics,10.1,Lead (8+ yrs),56.1,"Prompt Engineering, RAG, OpenAI API, Hugging Face, FastAPI",On-site,10,2025,2025-10-05
+Tiger Analytics,Research Scientist,Bangalore,Edtech,6.5,Senior (5-8 yrs),54.2,"PyTorch, LaTeX, Research, Arxiv, Python",On-site,11,2024,2024-11-24
+IBM Kolkata,AI Product Manager,Kolkata,SaaS,9.7,Lead (8+ yrs),73.4,"Analytics, SQL, Product Strategy, Python, ML Concepts",On-site,2,2025,2025-02-10
+Byju's,Machine Learning Engineer,Bangalore,Logistics,0.7,Entry Level (0-2 yrs),10.8,"MLflow, Python, Scikit-learn, Docker, PyTorch",Remote,8,2025,2025-08-26
+Meesho,Deep Learning Engineer,Bangalore,Logistics,0.9,Entry Level (0-2 yrs),16.4,"CUDA, Transformers, Python, TensorFlow",Hybrid,1,2024,2024-01-19
+Bounce,MLOps Engineer,Bangalore,Gaming,0.3,Entry Level (0-2 yrs),16.1,"MLflow, AWS, Airflow, Docker",On-site,2,2025,2025-02-23
+Accenture Kolkata,Machine Learning Engineer,Kolkata,Healthtech,0.2,Entry Level (0-2 yrs),16.5,"PyTorch, TensorFlow, Scikit-learn, SQL",On-site,1,2024,2024-01-03
+Flipkart,Deep Learning Engineer,Bangalore,Healthtech,8.6,Lead (8+ yrs),73.8,"CNNs, Keras, TensorFlow, Transformers",Hybrid,2,2024,2024-02-07
+Fractal Analytics,Data Analyst,Bangalore,Logistics,6.6,Senior (5-8 yrs),30.1,"Pandas, Power BI, SQL",Hybrid,1,2024,2024-01-17
+Accenture Kolkata,Computer Vision Engineer,Kolkata,SaaS,1.5,Entry Level (0-2 yrs),13.7,"PyTorch, OpenCV, CUDA",On-site,6,2025,2025-06-22
+Meesho,AI Engineer,Bangalore,Logistics,0.0,Entry Level (0-2 yrs),13.5,"Python, PyTorch, Docker, TensorFlow, FastAPI",On-site,12,2025,2025-12-19
+Zomato,Computer Vision Engineer,Bangalore,Edtech,3.0,Mid Level (2-5 yrs),23.9,"Python, YOLO, C++",On-site,2,2025,2025-02-13
+Navi Technologies,AI Product Manager,Bangalore,Edtech,4.1,Mid Level (2-5 yrs),23.9,"Python, Analytics, SQL, Roadmapping",Remote,8,2024,2024-08-03
+NIIT Technologies,LLM Engineer,Kolkata,Healthtech,3.4,Mid Level (2-5 yrs),28.7,"FastAPI, Hugging Face, Prompt Engineering, LangChain, Python",Remote,10,2025,2025-10-12
+Clevertap,ML Platform Engineer,Bangalore,Logistics,1.7,Entry Level (0-2 yrs),9.9,"Python, Scala, Docker, Databricks",Hybrid,3,2025,2025-03-25
+Cloudleaf,AI Engineer,Bangalore,SaaS,3.2,Mid Level (2-5 yrs),29.3,"TensorFlow, Docker, Python",Hybrid,7,2025,2025-07-08
+Analyttica,AI Engineer,Bangalore,E-commerce,9.5,Lead (8+ yrs),73.8,"Docker, FastAPI, Kubernetes, TensorFlow, AWS",On-site,11,2024,2024-11-24
+Bengal Shrachi,Deep Learning Engineer,Kolkata,SaaS,1.2,Entry Level (0-2 yrs),9.9,"Transformers, CUDA, PyTorch",Remote,2,2024,2024-02-22
+IBM Kolkata,Data Analyst,Kolkata,Fintech,1.3,Entry Level (0-2 yrs),6.7,"Statistics, Python, Power BI",Hybrid,11,2024,2024-11-15
+Mu Sigma,AI Product Manager,Bangalore,Logistics,2.6,Mid Level (2-5 yrs),28.6,"Python, Roadmapping, Analytics, SQL",Remote,10,2024,2024-10-20
+HCL Kolkata,AI Engineer,Kolkata,Logistics,5.2,Senior (5-8 yrs),57.0,"Python, Kubernetes, Docker",On-site,5,2024,2024-05-08
+Cloudleaf,Data Analyst,Bangalore,Healthtech,4.1,Mid Level (2-5 yrs),23.1,"Power BI, Python, Pandas, Tableau",On-site,7,2025,2025-07-27
+Ola,ML Platform Engineer,Bangalore,Healthtech,0.0,Entry Level (0-2 yrs),13.8,"Databricks, Docker, Scala",On-site,11,2025,2025-11-28
+Bounce,LLM Engineer,Bangalore,E-commerce,3.3,Mid Level (2-5 yrs),18.6,"Hugging Face, RAG, FastAPI, Prompt Engineering, LangChain",On-site,10,2024,2024-10-19
+MoEngage,NLP Engineer,Bangalore,Logistics,5.8,Senior (5-8 yrs),57.8,"spaCy, Python, FastAPI, BERT, PyTorch",On-site,8,2024,2024-08-05
+Quantiphi,Computer Vision Engineer,Bangalore,SaaS,2.2,Mid Level (2-5 yrs),32.8,"OpenCV, YOLO, Python",Hybrid,6,2024,2024-06-16
+Dunzo,Deep Learning Engineer,Bangalore,SaaS,3.0,Mid Level (2-5 yrs),22.1,"TensorFlow, PyTorch, Python, Transformers",On-site,8,2024,2024-08-19
+Ola,LLM Engineer,Bangalore,SaaS,2.9,Mid Level (2-5 yrs),16.7,"Python, OpenAI API, Prompt Engineering, LangChain, RAG",On-site,5,2024,2024-05-24
+CRED,AI Product Manager,Bangalore,Healthtech,7.0,Senior (5-8 yrs),41.1,"Python, SQL, ML Concepts",Hybrid,1,2025,2025-01-03
+Bengal Shrachi,AI Engineer,Kolkata,E-commerce,7.3,Senior (5-8 yrs),42.4,"PyTorch, Kubernetes, FastAPI, AWS",Hybrid,6,2024,2024-06-21
+Rapido,Data Scientist,Bangalore,Gaming,0.9,Entry Level (0-2 yrs),11.7,"Tableau, Statistics, R, Pandas",Hybrid,3,2025,2025-03-01
+Bounce,Deep Learning Engineer,Bangalore,Gaming,2.9,Mid Level (2-5 yrs),25.6,"Python, Keras, TensorFlow",Hybrid,11,2025,2025-11-11
+Bounce,Data Scientist,Bangalore,Logistics,1.2,Entry Level (0-2 yrs),11.5,"Tableau, R, Statistics, Power BI, SQL",Hybrid,3,2025,2025-03-18
+Flipkart,Data Scientist,Bangalore,E-commerce,0.2,Entry Level (0-2 yrs),7.2,"SQL, R, Power BI, Statistics",On-site,10,2024,2024-10-02
+Mindtree Kolkata,NLP Engineer,Kolkata,Gaming,10.6,Lead (8+ yrs),99.6,"Python, LLMs, Hugging Face",Hybrid,11,2024,2024-11-04
+Freshworks,Computer Vision Engineer,Bangalore,Healthtech,4.8,Mid Level (2-5 yrs),27.8,"C++, YOLO, PyTorch, TensorFlow",Hybrid,5,2024,2024-05-13
+Swiggy,Computer Vision Engineer,Bangalore,Cybersecurity,9.1,Lead (8+ yrs),80.8,"OpenCV, TensorFlow, YOLO, C++",On-site,9,2025,2025-09-07
+Razorpay,Deep Learning Engineer,Bangalore,Healthtech,5.3,Senior (5-8 yrs),32.2,"CNNs, TensorFlow, CUDA, Python, PyTorch",Hybrid,1,2024,2024-01-22
+Meesho,LLM Engineer,Bangalore,Edtech,0.8,Entry Level (0-2 yrs),6.0,"FastAPI, Hugging Face, Prompt Engineering, RAG, LangChain",Hybrid,1,2025,2025-01-23
+Technocraft,Data Scientist,Kolkata,Logistics,4.8,Mid Level (2-5 yrs),22.2,"SQL, Pandas, Python, Statistics, R",On-site,8,2025,2025-08-21
+Analyttica,Machine Learning Engineer,Bangalore,Edtech,10.6,Lead (8+ yrs),70.9,"Python, SQL, TensorFlow, PyTorch",Remote,8,2024,2024-08-05
+Flipkart,LLM Engineer,Bangalore,Fintech,9.0,Lead (8+ yrs),77.2,"Prompt Engineering, OpenAI API, Hugging Face, RAG, Python",On-site,6,2024,2024-06-13
+Bounce,ML Platform Engineer,Bangalore,Fintech,3.4,Mid Level (2-5 yrs),28.6,"Spark, Databricks, Kubernetes, Scala, Python",Hybrid,8,2024,2024-08-16
+Bengal Shrachi,Machine Learning Engineer,Kolkata,Healthtech,1.3,Entry Level (0-2 yrs),6.2,"Python, TensorFlow, Docker, PyTorch, SQL",Hybrid,2,2024,2024-02-04
+Bounce,AI Product Manager,Bangalore,Logistics,1.6,Entry Level (0-2 yrs),11.1,"Analytics, ML Concepts, Python, Product Strategy, Roadmapping",Hybrid,4,2024,2024-04-19
+Zomato,Data Scientist,Bangalore,Fintech,1.5,Entry Level (0-2 yrs),8.0,"Statistics, R, Pandas, Tableau",On-site,11,2025,2025-11-25
+Dunzo,Deep Learning Engineer,Bangalore,Cybersecurity,0.0,Entry Level (0-2 yrs),17.1,"CNNs, Keras, TensorFlow, CUDA, Transformers",Hybrid,4,2024,2024-04-21
+Fractal Analytics,Data Analyst,Bangalore,SaaS,0.3,Entry Level (0-2 yrs),14.3,"Python, Pandas, Tableau, SQL, Excel",On-site,1,2024,2024-01-07
+Quantiphi,Data Scientist,Bangalore,E-commerce,4.6,Mid Level (2-5 yrs),34.7,"R, Pandas, Power BI, SQL, Python",On-site,3,2025,2025-03-16
+LeadSquared,Machine Learning Engineer,Bangalore,Edtech,0.7,Entry Level (0-2 yrs),8.5,"TensorFlow, MLflow, PyTorch, Python",Hybrid,9,2024,2024-09-06
+Technocraft,Research Scientist,Kolkata,Logistics,1.8,Entry Level (0-2 yrs),14.7,"Statistics, Research, Mathematics, PyTorch, LaTeX",On-site,2,2025,2025-02-08
+MoEngage,Data Analyst,Bangalore,Healthtech,6.1,Senior (5-8 yrs),36.6,"Power BI, Tableau, SQL, Pandas",On-site,10,2025,2025-10-06
+Meesho,Deep Learning Engineer,Bangalore,Fintech,6.9,Senior (5-8 yrs),59.3,"TensorFlow, PyTorch, Python",On-site,2,2025,2025-02-15
+Netmeds,MLOps Engineer,Bangalore,Gaming,0.6,Entry Level (0-2 yrs),7.9,"Airflow, Docker, GCP, AWS, Python",Remote,8,2024,2024-08-19
+Fractal Analytics,Computer Vision Engineer,Bangalore,E-commerce,0.9,Entry Level (0-2 yrs),16.5,"PyTorch, YOLO, TensorFlow",Remote,10,2024,2024-10-19
+HCL Kolkata,Machine Learning Engineer,Kolkata,Cybersecurity,0.9,Entry Level (0-2 yrs),15.2,"PyTorch, MLflow, Docker",Hybrid,12,2024,2024-12-15
+Zomato,Research Scientist,Bangalore,E-commerce,7.1,Senior (5-8 yrs),42.2,"PyTorch, Research, LaTeX",Hybrid,2,2024,2024-02-16
+CRED,LLM Engineer,Bangalore,Logistics,3.7,Mid Level (2-5 yrs),26.7,"Hugging Face, LangChain, FastAPI, Prompt Engineering",Hybrid,12,2024,2024-12-28
+Mu Sigma,LLM Engineer,Bangalore,Edtech,0.1,Entry Level (0-2 yrs),11.1,"Prompt Engineering, RAG, FastAPI, LangChain",Hybrid,6,2024,2024-06-17
+Mindtree Kolkata,MLOps Engineer,Kolkata,Edtech,5.3,Senior (5-8 yrs),41.0,"Python, Kubernetes, AWS, Docker, Airflow",Hybrid,4,2024,2024-04-11
+Razorpay,ML Platform Engineer,Bangalore,SaaS,4.8,Mid Level (2-5 yrs),26.6,"Spark, Databricks, Scala, Kafka, Kubernetes",Hybrid,7,2025,2025-07-02
+InMobi,Deep Learning Engineer,Bangalore,Logistics,3.6,Mid Level (2-5 yrs),17.5,"Keras, CNNs, Transformers, TensorFlow, PyTorch",Hybrid,12,2024,2024-12-07
+Technocraft,Data Scientist,Kolkata,Edtech,1.8,Entry Level (0-2 yrs),9.5,"Python, R, SQL",Hybrid,8,2024,2024-08-28
+Darwinbox,Machine Learning Engineer,Bangalore,Cybersecurity,1.9,Entry Level (0-2 yrs),12.5,"PyTorch, TensorFlow, Docker",Hybrid,1,2025,2025-01-07
+Urban Company,NLP Engineer,Bangalore,Cybersecurity,6.6,Senior (5-8 yrs),40.1,"spaCy, FastAPI, PyTorch, BERT, LLMs",Hybrid,10,2024,2024-10-26
+Bounce,Computer Vision Engineer,Bangalore,Cybersecurity,0.7,Entry Level (0-2 yrs),9.5,"OpenCV, PyTorch, CUDA",Remote,10,2024,2024-10-23
+CRED,AI Engineer,Bangalore,Fintech,7.1,Senior (5-8 yrs),50.0,"PyTorch, AWS, Python",Remote,10,2024,2024-10-15
+CRED,NLP Engineer,Bangalore,SaaS,2.1,Mid Level (2-5 yrs),21.3,"Hugging Face, spaCy, BERT, PyTorch",On-site,1,2025,2025-01-16
+Technocraft,MLOps Engineer,Kolkata,Healthtech,1.9,Entry Level (0-2 yrs),12.6,"Kubernetes, AWS, GCP, MLflow, Docker",Hybrid,12,2025,2025-12-11
+MoEngage,Deep Learning Engineer,Bangalore,Cybersecurity,8.6,Lead (8+ yrs),88.6,"Python, CUDA, Keras, PyTorch",On-site,6,2024,2024-06-20
+Cloudleaf,Research Scientist,Bangalore,Edtech,1.9,Entry Level (0-2 yrs),9.3,"Python, Statistics, Mathematics",Remote,7,2024,2024-07-16
+Navi Technologies,Research Scientist,Bangalore,Gaming,11.6,Lead (8+ yrs),75.3,"LaTeX, Mathematics, Research",On-site,5,2025,2025-05-12
+Fractal Analytics,Research Scientist,Bangalore,Gaming,1.5,Entry Level (0-2 yrs),11.3,"Arxiv, Mathematics, Research, PyTorch",Hybrid,7,2024,2024-07-27
+Zomato,AI Engineer,Bangalore,Fintech,0.9,Entry Level (0-2 yrs),16.4,"Python, Docker, FastAPI, AWS",Hybrid,5,2025,2025-05-06
+Clevertap,AI Product Manager,Bangalore,SaaS,5.4,Senior (5-8 yrs),35.6,"Python, Roadmapping, ML Concepts, Product Strategy",Hybrid,5,2025,2025-05-18
+PhonePe,Machine Learning Engineer,Bangalore,SaaS,5.5,Senior (5-8 yrs),39.0,"Docker, SQL, PyTorch, Python, TensorFlow",Hybrid,8,2024,2024-08-01
+Freshworks,Deep Learning Engineer,Bangalore,Cybersecurity,8.3,Lead (8+ yrs),102.2,"CUDA, Keras, Transformers, TensorFlow, CNNs",Remote,2,2025,2025-02-17
+Flipkart,Computer Vision Engineer,Bangalore,Logistics,0.1,Entry Level (0-2 yrs),9.8,"OpenCV, PyTorch, C++, Python, TensorFlow",Hybrid,6,2024,2024-06-10
+Darwinbox,Data Scientist,Bangalore,Logistics,4.3,Mid Level (2-5 yrs),18.7,"Statistics, R, Power BI",Remote,11,2025,2025-11-09
+Clevertap,MLOps Engineer,Bangalore,Logistics,1.2,Entry Level (0-2 yrs),15.9,"Docker, Airflow, Kubernetes",Hybrid,7,2025,2025-07-06
+Meesho,Research Scientist,Bangalore,Cybersecurity,0.4,Entry Level (0-2 yrs),16.8,"LaTeX, Statistics, Arxiv, Python, PyTorch",Remote,2,2024,2024-02-01
+Ola,LLM Engineer,Bangalore,Edtech,4.5,Mid Level (2-5 yrs),32.8,"RAG, OpenAI API, LangChain, Prompt Engineering, Python",On-site,12,2024,2024-12-23
+Meesho,NLP Engineer,Bangalore,Gaming,0.2,Entry Level (0-2 yrs),14.3,"Python, PyTorch, BERT",On-site,2,2024,2024-02-26
+Cloudleaf,Machine Learning Engineer,Bangalore,E-commerce,4.7,Mid Level (2-5 yrs),15.9,"SQL, Python, Docker, MLflow",Hybrid,4,2024,2024-04-22
+Zomato,AI Engineer,Bangalore,Edtech,7.8,Senior (5-8 yrs),58.5,"TensorFlow, PyTorch, Docker, Kubernetes",On-site,10,2024,2024-10-17
+Unacademy,Computer Vision Engineer,Bangalore,Healthtech,1.5,Entry Level (0-2 yrs),6.1,"Python, OpenCV, TensorFlow, YOLO, CUDA",Hybrid,2,2024,2024-02-27
+Mu Sigma,Data Analyst,Bangalore,Cybersecurity,0.5,Entry Level (0-2 yrs),7.4,"SQL, Tableau, Statistics, Python",Hybrid,12,2025,2025-12-18
+Zomato,MLOps Engineer,Bangalore,Gaming,3.2,Mid Level (2-5 yrs),24.1,"Kubernetes, AWS, MLflow, Docker, GCP",On-site,7,2024,2024-07-28
+Rapido,Deep Learning Engineer,Bangalore,Edtech,9.5,Lead (8+ yrs),50.9,"CUDA, CNNs, Python, Transformers, PyTorch",On-site,7,2025,2025-07-23
+Razorpay,LLM Engineer,Bangalore,Gaming,11.9,Lead (8+ yrs),54.5,"OpenAI API, LangChain, RAG",On-site,7,2025,2025-07-09
+IBM Kolkata,AI Product Manager,Kolkata,SaaS,4.3,Mid Level (2-5 yrs),31.0,"Python, ML Concepts, Roadmapping, SQL",On-site,8,2024,2024-08-04
+Tiger Analytics,NLP Engineer,Bangalore,Fintech,2.4,Mid Level (2-5 yrs),17.0,"PyTorch, Python, BERT",Remote,7,2025,2025-07-05
+Navi Technologies,Data Scientist,Bangalore,Cybersecurity,7.0,Senior (5-8 yrs),45.6,"Power BI, Pandas, R, SQL",Hybrid,5,2025,2025-05-26
+Webel,Machine Learning Engineer,Kolkata,Gaming,8.1,Lead (8+ yrs),80.1,"PyTorch, Docker, TensorFlow",Hybrid,1,2024,2024-01-06
+Urban Company,Computer Vision Engineer,Bangalore,Cybersecurity,5.5,Senior (5-8 yrs),42.9,"CUDA, YOLO, C++, Python",Hybrid,11,2025,2025-11-16
+CRED,Research Scientist,Bangalore,Logistics,0.5,Entry Level (0-2 yrs),13.1,"Statistics, LaTeX, Research, Arxiv",On-site,10,2024,2024-10-05
+Capgemini Kolkata,LLM Engineer,Kolkata,Gaming,4.3,Mid Level (2-5 yrs),27.5,"Python, Hugging Face, OpenAI API, RAG",On-site,11,2024,2024-11-08
+Ola,AI Product Manager,Bangalore,Logistics,1.4,Entry Level (0-2 yrs),16.4,"Python, SQL, Product Strategy",On-site,11,2025,2025-11-19
+Sigmoid,Computer Vision Engineer,Bangalore,Edtech,0.9,Entry Level (0-2 yrs),6.3,"YOLO, TensorFlow, C++, PyTorch",Hybrid,2,2024,2024-02-11
+Bounce,ML Platform Engineer,Bangalore,SaaS,1.2,Entry Level (0-2 yrs),10.4,"Spark, Docker, Python, Scala",On-site,5,2025,2025-05-26
+MoEngage,Data Scientist,Bangalore,Gaming,6.7,Senior (5-8 yrs),47.8,"Python, Statistics, Tableau, Pandas",On-site,2,2025,2025-02-17
+HCL Kolkata,ML Platform Engineer,Kolkata,Healthtech,2.6,Mid Level (2-5 yrs),23.0,"Kubernetes, Docker, Scala, Spark, Python",Hybrid,4,2025,2025-04-09
+Webel,AI Product Manager,Kolkata,Healthtech,7.7,Senior (5-8 yrs),58.0,"Analytics, Product Strategy, SQL, ML Concepts, Python",On-site,12,2025,2025-12-28
+Byju's,Data Scientist,Bangalore,Gaming,4.5,Mid Level (2-5 yrs),20.3,"Tableau, R, SQL, Power BI",On-site,3,2024,2024-03-01
+Rapido,Computer Vision Engineer,Bangalore,Fintech,3.7,Mid Level (2-5 yrs),23.7,"Python, OpenCV, CUDA, PyTorch, C++",On-site,5,2024,2024-05-21
+Accenture Kolkata,Deep Learning Engineer,Kolkata,Logistics,5.2,Senior (5-8 yrs),56.9,"Keras, TensorFlow, Python, CUDA",Hybrid,2,2025,2025-02-27
+Meesho,NLP Engineer,Bangalore,Edtech,1.5,Entry Level (0-2 yrs),17.2,"FastAPI, LLMs, PyTorch, spaCy, Hugging Face",On-site,2,2025,2025-02-11
+Accenture Kolkata,Data Analyst,Kolkata,E-commerce,7.2,Senior (5-8 yrs),58.1,"Python, SQL, Statistics",Remote,8,2025,2025-08-09
+ITC Infotech,Deep Learning Engineer,Kolkata,Logistics,4.1,Mid Level (2-5 yrs),17.3,"CUDA, Transformers, PyTorch, TensorFlow, Python",Hybrid,6,2025,2025-06-01
+Dunzo,AI Product Manager,Bangalore,Gaming,1.5,Entry Level (0-2 yrs),15.6,"Analytics, SQL, Python",On-site,12,2025,2025-12-26
+Analyttica,NLP Engineer,Bangalore,SaaS,6.2,Senior (5-8 yrs),57.3,"spaCy, PyTorch, Python, Hugging Face",On-site,3,2025,2025-03-21
+Bounce,ML Platform Engineer,Bangalore,Gaming,2.1,Mid Level (2-5 yrs),32.3,"Docker, Databricks, Scala, Kafka",Remote,2,2024,2024-02-23
+Zomato,MLOps Engineer,Bangalore,Healthtech,4.2,Mid Level (2-5 yrs),26.0,"MLflow, AWS, Python, Airflow",Hybrid,11,2024,2024-11-01
+Darwinbox,Computer Vision Engineer,Bangalore,Cybersecurity,0.2,Entry Level (0-2 yrs),7.9,"CUDA, C++, OpenCV, YOLO, TensorFlow",Hybrid,12,2024,2024-12-09
+Cloudleaf,MLOps Engineer,Bangalore,E-commerce,5.6,Senior (5-8 yrs),42.4,"MLflow, GCP, Airflow",On-site,1,2024,2024-01-03
+Infosys Kolkata,Computer Vision Engineer,Kolkata,Logistics,5.5,Senior (5-8 yrs),42.0,"TensorFlow, PyTorch, OpenCV, Python",On-site,10,2024,2024-10-01
+Sigmoid,Deep Learning Engineer,Bangalore,Cybersecurity,6.5,Senior (5-8 yrs),36.7,"PyTorch, TensorFlow, CNNs",On-site,7,2024,2024-07-20
+Rapido,Computer Vision Engineer,Bangalore,E-commerce,5.6,Senior (5-8 yrs),35.4,"Python, PyTorch, CUDA",Hybrid,4,2025,2025-04-19
+Fractal Analytics,Data Scientist,Bangalore,Gaming,0.3,Entry Level (0-2 yrs),9.9,"Pandas, Tableau, R, Power BI, SQL",Hybrid,5,2024,2024-05-04
+Swiggy,MLOps Engineer,Bangalore,Gaming,9.9,Lead (8+ yrs),74.8,"AWS, Airflow, Python, GCP, Docker",On-site,7,2025,2025-07-05
+Webel,Machine Learning Engineer,Kolkata,Gaming,2.8,Mid Level (2-5 yrs),25.1,"PyTorch, Scikit-learn, Python, TensorFlow",On-site,2,2025,2025-02-02
+Technocraft,Computer Vision Engineer,Kolkata,Gaming,7.8,Senior (5-8 yrs),38.5,"TensorFlow, PyTorch, C++, CUDA",Remote,6,2025,2025-06-25
+Webel,ML Platform Engineer,Kolkata,Cybersecurity,3.3,Mid Level (2-5 yrs),18.8,"Spark, Scala, Python",On-site,12,2025,2025-12-14
+Dunzo,Deep Learning Engineer,Bangalore,Edtech,0.7,Entry Level (0-2 yrs),14.5,"CUDA, Transformers, Python, PyTorch",On-site,4,2025,2025-04-06
+Accenture Kolkata,Research Scientist,Kolkata,Healthtech,6.7,Senior (5-8 yrs),49.9,"Statistics, Python, Arxiv",Hybrid,2,2024,2024-02-25
+Razorpay,MLOps Engineer,Bangalore,Healthtech,1.4,Entry Level (0-2 yrs),14.2,"Kubernetes, Airflow, Python, GCP",On-site,8,2025,2025-08-15
+Freshworks,AI Product Manager,Bangalore,SaaS,3.0,Mid Level (2-5 yrs),15.9,"ML Concepts, Python, SQL, Product Strategy, Roadmapping",On-site,1,2024,2024-01-18
+HCL Kolkata,Data Scientist,Kolkata,Gaming,2.5,Mid Level (2-5 yrs),34.3,"Python, Power BI, R, Statistics",Hybrid,5,2024,2024-05-04
+Bounce,Data Analyst,Bangalore,E-commerce,7.8,Senior (5-8 yrs),57.1,"Python, Excel, SQL, Pandas, Tableau",Hybrid,7,2025,2025-07-09
+Sigmoid,Data Scientist,Bangalore,Logistics,7.4,Senior (5-8 yrs),48.4,"Tableau, Pandas, Python, Statistics",Remote,11,2024,2024-11-21
+Meesho,Deep Learning Engineer,Bangalore,Healthtech,3.9,Mid Level (2-5 yrs),16.7,"CUDA, Python, Transformers, TensorFlow",Remote,11,2025,2025-11-27
+Sigmoid,Computer Vision Engineer,Bangalore,Cybersecurity,3.7,Mid Level (2-5 yrs),33.3,"Python, TensorFlow, YOLO, CUDA, C++",Hybrid,10,2025,2025-10-12
+Zomato,Research Scientist,Bangalore,Edtech,1.5,Entry Level (0-2 yrs),11.6,"Arxiv, Mathematics, Python",Hybrid,12,2025,2025-12-11
+Fractal Analytics,ML Platform Engineer,Bangalore,SaaS,4.4,Mid Level (2-5 yrs),21.8,"Spark, Scala, Python",Remote,2,2025,2025-02-18
+Mu Sigma,Data Scientist,Bangalore,SaaS,1.3,Entry Level (0-2 yrs),11.5,"Power BI, Tableau, Statistics, Pandas",Hybrid,10,2025,2025-10-23
+Clevertap,ML Platform Engineer,Bangalore,E-commerce,2.9,Mid Level (2-5 yrs),17.5,"Spark, Python, Databricks",Remote,4,2025,2025-04-21
+PhonePe,Data Analyst,Bangalore,Cybersecurity,7.6,Senior (5-8 yrs),46.2,"Excel, Tableau, Python",Hybrid,2,2024,2024-02-05
+Fractal Analytics,Deep Learning Engineer,Bangalore,Fintech,4.6,Mid Level (2-5 yrs),26.7,"TensorFlow, Keras, CUDA",On-site,2,2025,2025-02-14
+Accenture Kolkata,AI Product Manager,Kolkata,Fintech,3.7,Mid Level (2-5 yrs),20.8,"ML Concepts, Analytics, Roadmapping, Product Strategy",Hybrid,7,2025,2025-07-18
+Dunzo,ML Platform Engineer,Bangalore,SaaS,3.4,Mid Level (2-5 yrs),24.9,"Kafka, Docker, Databricks, Python, Kubernetes",Hybrid,8,2025,2025-08-15
+PhonePe,AI Product Manager,Bangalore,Gaming,9.4,Lead (8+ yrs),92.1,"Analytics, ML Concepts, SQL, Roadmapping, Python",Hybrid,11,2025,2025-11-26
+Urban Company,AI Engineer,Bangalore,Cybersecurity,2.8,Mid Level (2-5 yrs),30.0,"FastAPI, PyTorch, Kubernetes, Docker, Python",On-site,7,2025,2025-07-10
+Analyttica,Machine Learning Engineer,Bangalore,Logistics,9.4,Lead (8+ yrs),68.3,"Scikit-learn, Docker, MLflow, Python, PyTorch",Hybrid,10,2024,2024-10-04
+Tiger Analytics,Computer Vision Engineer,Bangalore,Fintech,11.1,Lead (8+ yrs),103.9,"PyTorch, OpenCV, TensorFlow, Python, C++",Remote,8,2025,2025-08-27
+Wipro Kolkata,AI Product Manager,Kolkata,E-commerce,4.6,Mid Level (2-5 yrs),17.0,"Product Strategy, Roadmapping, Analytics, ML Concepts, Python",Remote,3,2025,2025-03-23
+Quantiphi,Deep Learning Engineer,Bangalore,Cybersecurity,5.3,Senior (5-8 yrs),49.4,"Transformers, PyTorch, Python, CNNs",Remote,1,2024,2024-01-27
+Capgemini Kolkata,Computer Vision Engineer,Kolkata,Gaming,2.3,Mid Level (2-5 yrs),22.4,"PyTorch, CUDA, OpenCV, TensorFlow",Hybrid,3,2025,2025-03-14
+NIIT Technologies,Deep Learning Engineer,Kolkata,Edtech,10.1,Lead (8+ yrs),97.8,"CUDA, PyTorch, Python",On-site,6,2025,2025-06-25
+Swiggy,Data Analyst,Bangalore,Gaming,7.0,Senior (5-8 yrs),49.2,"SQL, Pandas, Power BI, Excel, Python",Remote,12,2025,2025-12-24
+slice,MLOps Engineer,Bangalore,E-commerce,0.6,Entry Level (0-2 yrs),12.3,"AWS, MLflow, GCP",Remote,10,2025,2025-10-23
+Bounce,ML Platform Engineer,Bangalore,Healthtech,2.6,Mid Level (2-5 yrs),21.0,"Kubernetes, Kafka, Docker",Hybrid,9,2025,2025-09-07
+Analyttica,Computer Vision Engineer,Bangalore,SaaS,4.3,Mid Level (2-5 yrs),18.2,"C++, TensorFlow, CUDA",On-site,5,2025,2025-05-17
+Swiggy,MLOps Engineer,Bangalore,Logistics,1.0,Entry Level (0-2 yrs),7.5,"Python, MLflow, Kubernetes, GCP, Docker",Remote,12,2024,2024-12-12
+LeadSquared,LLM Engineer,Bangalore,Cybersecurity,2.4,Mid Level (2-5 yrs),22.6,"LangChain, Python, OpenAI API, FastAPI, Hugging Face",On-site,12,2025,2025-12-27
+Zomato,Machine Learning Engineer,Bangalore,Gaming,2.4,Mid Level (2-5 yrs),19.3,"TensorFlow, SQL, MLflow",Hybrid,9,2025,2025-09-28
+Tiger Analytics,ML Platform Engineer,Bangalore,Healthtech,3.3,Mid Level (2-5 yrs),33.6,"Databricks, Docker, Spark, Kubernetes",Hybrid,8,2024,2024-08-23
+Quantiphi,Data Scientist,Bangalore,Gaming,3.4,Mid Level (2-5 yrs),15.7,"Statistics, SQL, Python",On-site,6,2025,2025-06-02
+Razorpay,MLOps Engineer,Bangalore,Gaming,0.7,Entry Level (0-2 yrs),9.5,"GCP, Docker, AWS",On-site,5,2025,2025-05-07
+MoEngage,Deep Learning Engineer,Bangalore,SaaS,1.1,Entry Level (0-2 yrs),6.8,"CUDA, Transformers, Keras",Hybrid,6,2025,2025-06-16
+Mphasis,AI Product Manager,Kolkata,Logistics,0.3,Entry Level (0-2 yrs),13.6,"Analytics, ML Concepts, SQL, Python",On-site,10,2025,2025-10-13
+Mu Sigma,MLOps Engineer,Bangalore,Fintech,4.9,Mid Level (2-5 yrs),32.8,"Kubernetes, AWS, Python, Docker, GCP",Hybrid,12,2025,2025-12-18
+Darwinbox,Research Scientist,Bangalore,Cybersecurity,1.9,Entry Level (0-2 yrs),12.5,"Statistics, Arxiv, PyTorch",Hybrid,1,2024,2024-01-22
+TCS Kolkata,Machine Learning Engineer,Kolkata,Fintech,0.4,Entry Level (0-2 yrs),16.0,"PyTorch, Python, MLflow, TensorFlow, Scikit-learn",Hybrid,1,2025,2025-01-14
+Flipkart,Research Scientist,Bangalore,Healthtech,0.5,Entry Level (0-2 yrs),7.4,"Statistics, PyTorch, Research",On-site,2,2024,2024-02-10
+Mindtree Kolkata,AI Engineer,Kolkata,Healthtech,1.9,Entry Level (0-2 yrs),8.2,"Python, TensorFlow, FastAPI, AWS, PyTorch",Hybrid,6,2025,2025-06-13
+NIIT Technologies,Data Scientist,Kolkata,Gaming,0.5,Entry Level (0-2 yrs),13.2,"Pandas, Statistics, Tableau",Remote,5,2024,2024-05-11
+Sigmoid,Data Scientist,Bangalore,Edtech,3.2,Mid Level (2-5 yrs),19.7,"SQL, Statistics, Tableau",On-site,9,2024,2024-09-10
+Fractal Analytics,Data Scientist,Bangalore,E-commerce,6.5,Senior (5-8 yrs),53.5,"SQL, Statistics, R",Hybrid,7,2025,2025-07-02
+Fractal Analytics,AI Product Manager,Bangalore,Gaming,1.9,Entry Level (0-2 yrs),6.0,"Python, Roadmapping, Analytics, ML Concepts",Remote,11,2024,2024-11-19
+Cognizant Kolkata,Machine Learning Engineer,Kolkata,Healthtech,1.1,Entry Level (0-2 yrs),6.8,"PyTorch, SQL, Python",Hybrid,5,2025,2025-05-07
+Bounce,MLOps Engineer,Bangalore,E-commerce,7.8,Senior (5-8 yrs),49.1,"MLflow, Kubernetes, Docker, AWS, Airflow",Hybrid,10,2025,2025-10-01
+TCS Kolkata,ML Platform Engineer,Kolkata,Cybersecurity,10.4,Lead (8+ yrs),50.3,"Databricks, Spark, Docker",Hybrid,9,2024,2024-09-26
+Mindtree Kolkata,Data Scientist,Kolkata,Logistics,4.7,Mid Level (2-5 yrs),31.3,"Tableau, Python, SQL, Pandas",On-site,12,2024,2024-12-04
+slice,NLP Engineer,Bangalore,Edtech,2.7,Mid Level (2-5 yrs),15.4,"FastAPI, PyTorch, spaCy, Hugging Face",Hybrid,11,2025,2025-11-26
+PhonePe,Deep Learning Engineer,Bangalore,Gaming,8.1,Lead (8+ yrs),84.5,"CNNs, Keras, PyTorch, Python, CUDA",On-site,5,2025,2025-05-06
+LeadSquared,LLM Engineer,Bangalore,Healthtech,4.0,Mid Level (2-5 yrs),26.3,"RAG, LangChain, Python",On-site,10,2024,2024-10-17
+Freshworks,NLP Engineer,Bangalore,Gaming,5.1,Senior (5-8 yrs),59.1,"LLMs, PyTorch, spaCy, BERT, Python",Hybrid,11,2024,2024-11-28
+HCL Kolkata,Data Analyst,Kolkata,SaaS,1.4,Entry Level (0-2 yrs),11.6,"Power BI, SQL, Python, Pandas",Remote,9,2025,2025-09-11
+Unacademy,MLOps Engineer,Bangalore,E-commerce,1.1,Entry Level (0-2 yrs),6.3,"Docker, AWS, MLflow, Python, Airflow",On-site,5,2024,2024-05-21
+Flipkart,Deep Learning Engineer,Bangalore,Cybersecurity,2.1,Mid Level (2-5 yrs),30.9,"Transformers, TensorFlow, PyTorch, Python",On-site,6,2024,2024-06-27
+Bounce,NLP Engineer,Bangalore,Edtech,11.1,Lead (8+ yrs),93.4,"FastAPI, BERT, LLMs",On-site,1,2024,2024-01-13
+Urban Company,LLM Engineer,Bangalore,Edtech,0.3,Entry Level (0-2 yrs),17.0,"Python, OpenAI API, RAG, Hugging Face",On-site,1,2024,2024-01-10
+HCL Kolkata,Data Scientist,Kolkata,Gaming,3.2,Mid Level (2-5 yrs),32.3,"Statistics, Python, Pandas, Power BI, R",Remote,10,2024,2024-10-11
+LeadSquared,Machine Learning Engineer,Bangalore,E-commerce,3.0,Mid Level (2-5 yrs),18.8,"Python, MLflow, Docker",Remote,3,2025,2025-03-12
+MoEngage,AI Product Manager,Bangalore,Logistics,2.7,Mid Level (2-5 yrs),30.9,"SQL, Python, ML Concepts",On-site,9,2024,2024-09-05
+Navi Technologies,MLOps Engineer,Bangalore,Fintech,1.9,Entry Level (0-2 yrs),12.2,"AWS, Docker, Python, GCP, Kubernetes",Hybrid,4,2024,2024-04-21
+IBM Kolkata,Data Scientist,Kolkata,SaaS,1.3,Entry Level (0-2 yrs),14.3,"Statistics, Tableau, SQL, Power BI",Hybrid,3,2024,2024-03-15
+NIIT Technologies,Machine Learning Engineer,Kolkata,Cybersecurity,4.8,Mid Level (2-5 yrs),27.8,"Scikit-learn, PyTorch, MLflow, Docker, Python",Hybrid,6,2025,2025-06-07
+Rapido,Machine Learning Engineer,Bangalore,E-commerce,2.2,Mid Level (2-5 yrs),15.6,"Scikit-learn, TensorFlow, PyTorch",Hybrid,6,2024,2024-06-01
+Ola,AI Engineer,Bangalore,SaaS,0.5,Entry Level (0-2 yrs),8.1,"PyTorch, AWS, Kubernetes, Python, FastAPI",Remote,1,2024,2024-01-13
+Dunzo,Data Scientist,Bangalore,Edtech,0.4,Entry Level (0-2 yrs),11.5,"Power BI, SQL, R, Pandas",On-site,3,2024,2024-03-07
+Clevertap,MLOps Engineer,Bangalore,E-commerce,0.9,Entry Level (0-2 yrs),13.6,"GCP, Airflow, AWS",Remote,5,2024,2024-05-11
+Darwinbox,Computer Vision Engineer,Bangalore,Edtech,7.6,Senior (5-8 yrs),59.1,"OpenCV, CUDA, Python, YOLO",On-site,7,2025,2025-07-16
+CRED,MLOps Engineer,Bangalore,Fintech,6.6,Senior (5-8 yrs),44.5,"MLflow, Kubernetes, Airflow, GCP",On-site,4,2025,2025-04-28
+Unacademy,Computer Vision Engineer,Bangalore,Edtech,3.1,Mid Level (2-5 yrs),18.1,"PyTorch, TensorFlow, Python, OpenCV",On-site,9,2025,2025-09-08
+Fractal Analytics,Research Scientist,Bangalore,Gaming,3.3,Mid Level (2-5 yrs),24.4,"Research, Mathematics, Arxiv, Statistics",On-site,8,2024,2024-08-09
+InMobi,Data Scientist,Bangalore,Edtech,1.0,Entry Level (0-2 yrs),12.6,"Power BI, SQL, R",On-site,6,2024,2024-06-18
+Unacademy,ML Platform Engineer,Bangalore,SaaS,0.6,Entry Level (0-2 yrs),15.8,"Scala, Kafka, Spark, Kubernetes, Databricks",On-site,5,2025,2025-05-27
+Mu Sigma,Data Analyst,Bangalore,E-commerce,7.3,Senior (5-8 yrs),30.4,"Power BI, Python, Tableau, Pandas, SQL",Hybrid,9,2025,2025-09-24
+Capgemini Kolkata,Data Scientist,Kolkata,Fintech,0.4,Entry Level (0-2 yrs),15.2,"Pandas, R, Power BI, Statistics, SQL",On-site,10,2024,2024-10-10
+ITC Infotech,Deep Learning Engineer,Kolkata,Logistics,7.5,Senior (5-8 yrs),40.2,"CUDA, CNNs, Transformers, TensorFlow",Hybrid,10,2024,2024-10-05
+Byju's,AI Product Manager,Bangalore,Gaming,3.8,Mid Level (2-5 yrs),27.2,"ML Concepts, SQL, Analytics, Product Strategy",On-site,2,2025,2025-02-19
+Mindtree Kolkata,Computer Vision Engineer,Kolkata,Cybersecurity,0.2,Entry Level (0-2 yrs),12.6,"C++, CUDA, TensorFlow",On-site,4,2024,2024-04-13
+PhonePe,Computer Vision Engineer,Bangalore,Healthtech,2.2,Mid Level (2-5 yrs),16.1,"Python, OpenCV, PyTorch, YOLO, CUDA",Remote,3,2025,2025-03-16
+Mu Sigma,NLP Engineer,Bangalore,E-commerce,0.4,Entry Level (0-2 yrs),11.2,"FastAPI, BERT, Hugging Face, spaCy, PyTorch",Hybrid,11,2025,2025-11-09
+Meesho,Deep Learning Engineer,Bangalore,Fintech,0.8,Entry Level (0-2 yrs),15.7,"TensorFlow, Keras, CUDA, CNNs, PyTorch",Hybrid,5,2025,2025-05-12
+Clevertap,Computer Vision Engineer,Bangalore,Cybersecurity,4.5,Mid Level (2-5 yrs),32.0,"OpenCV, C++, TensorFlow, YOLO",On-site,11,2024,2024-11-23
+Mu Sigma,LLM Engineer,Bangalore,E-commerce,9.0,Lead (8+ yrs),110.9,"Prompt Engineering, RAG, OpenAI API, Python",Remote,7,2024,2024-07-12
+Razorpay,Research Scientist,Bangalore,Fintech,6.0,Senior (5-8 yrs),43.5,"PyTorch, Statistics, Python, Mathematics",On-site,12,2025,2025-12-13
+Mu Sigma,NLP Engineer,Bangalore,Cybersecurity,2.0,Mid Level (2-5 yrs),17.3,"spaCy, FastAPI, BERT",Hybrid,2,2024,2024-02-23
+TCS Kolkata,Deep Learning Engineer,Kolkata,SaaS,7.5,Senior (5-8 yrs),35.1,"Keras, Python, PyTorch",On-site,12,2025,2025-12-06
+Netmeds,Machine Learning Engineer,Bangalore,E-commerce,2.5,Mid Level (2-5 yrs),22.2,"SQL, Python, MLflow",Hybrid,1,2024,2024-01-13
+Fractal Analytics,Machine Learning Engineer,Bangalore,E-commerce,2.1,Mid Level (2-5 yrs),22.5,"Scikit-learn, TensorFlow, Docker",On-site,7,2024,2024-07-01
+Unacademy,ML Platform Engineer,Bangalore,Edtech,2.7,Mid Level (2-5 yrs),32.6,"Spark, Databricks, Scala, Python, Kubernetes",Hybrid,6,2024,2024-06-20
+Analyttica,Data Analyst,Bangalore,Logistics,8.5,Lead (8+ yrs),65.0,"Excel, Python, SQL, Tableau",On-site,4,2025,2025-04-08
+Rapido,Computer Vision Engineer,Bangalore,Cybersecurity,3.1,Mid Level (2-5 yrs),16.3,"YOLO, PyTorch, TensorFlow",Remote,2,2024,2024-02-09
+Bengal Shrachi,MLOps Engineer,Kolkata,Cybersecurity,10.8,Lead (8+ yrs),97.5,"Docker, Kubernetes, GCP, AWS, MLflow",On-site,1,2025,2025-01-13
+MoEngage,NLP Engineer,Bangalore,E-commerce,4.1,Mid Level (2-5 yrs),15.3,"LLMs, Python, spaCy",Hybrid,4,2024,2024-04-02
+Tiger Analytics,Computer Vision Engineer,Bangalore,Logistics,0.8,Entry Level (0-2 yrs),13.7,"CUDA, TensorFlow, YOLO",On-site,6,2024,2024-06-17
+HCL Kolkata,ML Platform Engineer,Kolkata,Fintech,7.3,Senior (5-8 yrs),36.9,"Kafka, Scala, Spark, Kubernetes, Databricks",Remote,11,2024,2024-11-26
